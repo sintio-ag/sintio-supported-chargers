@@ -1,5 +1,58 @@
 [
   {
+    "version": "3.38",
+    "date": "2026-12-01",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added an **installation panel on the public map**: clicking a pin lists every charge point, grouped by charger, with charger images and connector details. The selected pin stays centred next to the panel.",
+          "Added the **organization logo on the public map** of a white-label subdomain.",
+          "Added a **request change** dialog for an org user's details."
+        ],
+        "enhancements": [
+          "Made the **RFID badge optional** when creating an org user.",
+          "Limited the **depositor name, street and city** to 70 characters.",
+          "Collapsed **third-party subscriptions** on the charger detail page after 3 items.",
+          "Showed the **installation subscription name** instead of \"View subscription\", or \"NA\" when there is none.",
+          "Put the **charging sessions table columns** in the personal space in the same order as in the organization space.",
+          "Showed the **charger identifier** under the charger name in the group chargers table."
+        ],
+        "bugfixes": [
+          "Fixed the **8-day connectivity chart** tooltip end date, and matched its arrows to the tariff and carousel arrows.",
+          "Fixed the **org user search** header shifting on error, and placed the link icon next to the username.",
+          "Changed \"dynamic\" to **\"imported\"** in the admin imported tariff flow.",
+          "Added a gap between the **no-installation bar** and the charger image in the chargers list.",
+          "Wrapped long **emails in the technical contacts tables** instead of cutting them off."
+        ],
+        "chores": [
+          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.14",
+    "date": "2026-12-01",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **free charging**: when public charging is free, users start without a payment method. A free banner shows on the start and thank-you pages, prices are hidden during the session, and the flow mentions the live session link instead of a receipt."
+        ],
+        "enhancements": [
+          "Made the **payment method tabs** switch without a page reload and stay in place.",
+          "Kept the **payment logos** readable on small screens.",
+          "Showed only the **wallets the browser supports** in the wallet tab, even when the page opens on the TWINT tab.",
+          "Focused the **email field** on page load and after a tab change, including on PIN chargers, without showing a validation error."
+        ],
+        "chores": [
+          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+        ]
+      }
+    }
+  },
+  {
     "version": "3.37",
     "date": "2026-11-17",
     "category": "portal",
