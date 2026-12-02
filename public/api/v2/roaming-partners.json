@@ -395,40 +395,16 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           },
           {
-            "countryCode": "ES",
-            "partyId": "AVC",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg"
-          },
-          {
             "countryCode": "AT",
             "partyId": "OIS",
             "role": "EMSP",
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg"
           },
           {
-            "countryCode": "RO",
-            "partyId": "PET",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
-          },
-          {
             "countryCode": "AT",
             "partyId": "OMS",
             "role": "EMSP",
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg"
-          },
-          {
-            "countryCode": "RO",
-            "partyId": "OMV",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
-          },
-          {
-            "countryCode": "BE",
-            "partyId": "Q8E",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           },
           {
             "countryCode": "NL",
@@ -455,6 +431,119 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_orig.svg"
+      },
+      {
+        "id": "omv-petrom",
+        "name": "OMV Petrom",
+        "company": {
+          "legalName": "OMV Petrom S.A.",
+          "street": "Strada Coralilor 22",
+          "postalCode": "013329",
+          "city": "Bucharest",
+          "country": "RO",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg",
+          "vatId": null
+        },
+        "website": "https://www.omvpetrom.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "RO",
+            "partyId": "PET",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
+          },
+          {
+            "countryCode": "RO",
+            "partyId": "OMV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_orig.svg"
+      },
+      {
+        "id": "q8",
+        "name": "Q8",
+        "company": {
+          "legalName": "Kuwait Petroleum (Belgium) NV",
+          "street": "Desguinlei 100, bus 8",
+          "postalCode": "2018",
+          "city": "Antwerpen",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://www.q8.be",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "Q8E",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "arval",
+        "name": "Arval",
+        "company": {
+          "legalName": "Arval (Schweiz) AG",
+          "street": "Suurstoffi 22",
+          "postalCode": "6343",
+          "city": "Rotkreuz",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.arval.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "ES",
+            "partyId": "AVC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_orig.svg"
       }
     ]
   },
