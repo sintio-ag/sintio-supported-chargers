@@ -109,26 +109,28 @@ const RoamingPartners = () => {
         </picture>
       );
     })(),
-    Name: (
-      <>
-        {brand.name}
-        {partner.status === "IN_PREPARATION" && (
-          <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
-            In preparation
-          </span>
-        )}
-        {isSubBrand(brand, partner) && (
-          <span className="block text-xs text-gray-500">
-            via {partner.name}
-          </span>
-        )}
-        {(brand.company?.legalName ?? partner.legalName) && (
-          <span className="block text-xs">
-            {brand.company?.legalName ?? partner.legalName}
-          </span>
-        )}
-      </>
-    ),
+    Name: (() => {
+      const legalName = brand.company?.legalName ?? partner.legalName;
+      return (
+        <>
+          {brand.name}
+          {partner.status === "IN_PREPARATION" && (
+            <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
+              In preparation
+            </span>
+          )}
+          {isSubBrand(brand, partner) && (
+            <span className="block text-xs text-gray-500">
+              via {partner.name}
+            </span>
+          )}
+          {/* Skip the legal name when it only repeats the brand name */}
+          {legalName && legalName !== brand.name && (
+            <span className="block text-xs">{legalName}</span>
+          )}
+        </>
+      );
+    })(),
     Parties: (
       <>
         {brand.parties.map((party) => (
@@ -161,7 +163,7 @@ const RoamingPartners = () => {
       );
     })(),
     Website: (() => {
-      const website = brand.website ?? partner.website;
+      const website = brand.website;
       return website?.startsWith("http") ? (
         <a
           href={website}
