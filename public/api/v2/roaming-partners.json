@@ -1059,12 +1059,6 @@
           },
           {
             "countryCode": "CH",
-            "partyId": "IWB",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
-          },
-          {
-            "countryCode": "CH",
             "partyId": "XAX",
             "role": "EMSP",
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
@@ -1162,6 +1156,47 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_orig.svg"
+      },
+      {
+        "id": "iwb",
+        "name": "IWB",
+        "company": {
+          "legalName": "IWB Industrielle Werke Basel",
+          "street": "Margarethenstrasse 40",
+          "postalCode": "4002",
+          "city": "Basel",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.iwb.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "IWB",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_orig.svg"
       }
     ]
   },
