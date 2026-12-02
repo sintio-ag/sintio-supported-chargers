@@ -1419,6 +1419,47 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_orig.svg"
+      },
+      {
+        "id": "agrola",
+        "name": "AGROLA",
+        "company": {
+          "legalName": "AGROLA AG",
+          "street": "Theaterstrasse 15a",
+          "postalCode": "8401",
+          "city": "Winterthur",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.agrola.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "AGR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_orig.svg"
       }
     ]
   },
