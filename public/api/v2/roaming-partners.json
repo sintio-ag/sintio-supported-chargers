@@ -642,6 +642,906 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_orig.svg"
+      },
+      {
+        "id": "allego",
+        "name": "Allego",
+        "company": {
+          "legalName": "Allego",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ALL",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "anwb-energie",
+        "name": "ANWB Energie B.V.",
+        "company": {
+          "legalName": "ANWB Energie B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ANW",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "athlon-car-lease-netherlands",
+        "name": "Athlon Car Lease Netherlands B.V.",
+        "company": {
+          "legalName": "Athlon Car Lease Netherlands B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ATH",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "avia-switzerland",
+        "name": "Avia Switzerland",
+        "company": {
+          "legalName": "Avia Switzerland",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "AVI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "avia-nl",
+        "name": "AVIA NL",
+        "company": {
+          "legalName": "AVIA NL",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "AVI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "berkman-mobility-card",
+        "name": "Berkman / Mobility Card",
+        "company": {
+          "legalName": "Berkman / Mobility Card",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "MBC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "blink-charging-europe",
+        "name": "Blink Charging Europe",
+        "company": {
+          "legalName": "Blink Charging Europe",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "BLK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "connectned",
+        "name": "ConnectNed B.V.",
+        "company": {
+          "legalName": "ConnectNed B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "CON",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "edenred-mobility-france",
+        "name": "Edenred Mobility France",
+        "company": {
+          "legalName": "Edenred Mobility France",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "EMF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "edenred-uta-mobility",
+        "name": "Edenred UTA Mobility S.r.l.",
+        "company": {
+          "legalName": "Edenred UTA Mobility S.r.l.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "IT",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "IT",
+            "partyId": "EUM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "enercity",
+        "name": "Enercity AG",
+        "company": {
+          "legalName": "Enercity AG",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "ENC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "e-on-de",
+        "name": "E.ON DE",
+        "company": {
+          "legalName": "E.ON DE",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "EED",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "enviem",
+        "name": "Enviem",
+        "company": {
+          "legalName": "Enviem",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ENV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "essent",
+        "name": "Essent",
+        "company": {
+          "legalName": "Essent",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ESE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "fastned",
+        "name": "Fastned",
+        "company": {
+          "legalName": "Fastned",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "FAS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "fraikin",
+        "name": "Fraikin",
+        "company": {
+          "legalName": "Fraikin",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "FRK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "general-motors",
+        "name": "General Motors",
+        "company": {
+          "legalName": "General Motors",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "GMC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "greenchoice",
+        "name": "Greenchoice",
+        "company": {
+          "legalName": "Greenchoice",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "GRE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "jolt-energy",
+        "name": "Jolt Energy",
+        "company": {
+          "legalName": "Jolt Energy",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "JEG",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "justplugin",
+        "name": "Justplugin",
+        "company": {
+          "legalName": "Justplugin",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "JST",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "kia-connect",
+        "name": "Kia Connect GmbH",
+        "company": {
+          "legalName": "Kia Connect GmbH",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "KIA",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "laadkompas",
+        "name": "Laadkompas B.V.",
+        "company": {
+          "legalName": "Laadkompas B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "LKS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "leap24",
+        "name": "Leap24",
+        "company": {
+          "legalName": "Leap24",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "24L",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "dieteren-energy",
+        "name": "D’Ieteren Energy",
+        "company": {
+          "legalName": "D’Ieteren Energy",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "MBR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "maingau-energie",
+        "name": "MAINGAU Energie GmbH",
+        "company": {
+          "legalName": "MAINGAU Energie GmbH",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "MEG",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "mbrella",
+        "name": "Mbrella",
+        "company": {
+          "legalName": "Mbrella",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "AMO",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "michelin-connected-fleet",
+        "name": "Michelin Connected Fleet",
+        "company": {
+          "legalName": "Michelin Connected Fleet",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "GB",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "GB",
+            "partyId": "MCF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "norsk-elbilforening-ladeklubben",
+        "name": "Norsk elbilforening / Ladeklubben",
+        "company": {
+          "legalName": "Norsk elbilforening / Ladeklubben",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NO",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NO",
+            "partyId": "NEF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "avia-france",
+        "name": "Avia France",
+        "company": {
+          "legalName": "Avia France",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "PYE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "sparki",
+        "name": "Sparki B.V.",
+        "company": {
+          "legalName": "Sparki B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "SPK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "stromnow",
+        "name": "StromNow",
+        "company": {
+          "legalName": "StromNow",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "SNW",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "tvm",
+        "name": "TVM",
+        "company": {
+          "legalName": "TVM",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "TVM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "union-tank-eckstein",
+        "name": "UNION TANK Eckstein GmbH & Co. KG",
+        "company": {
+          "legalName": "UNION TANK Eckstein GmbH & Co. KG",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "UTA",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "van-mossel-energy-services",
+        "name": "Van Mossel Energy Services B.V.",
+        "company": {
+          "legalName": "Van Mossel Energy Services B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "VME",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "wattiqo",
+        "name": "Wattiqo B.V.",
+        "company": {
+          "legalName": "Wattiqo B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "WTQ",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "wex",
+        "name": "WEX",
+        "company": {
+          "legalName": "WEX",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "WEX",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
       }
     ]
   },
