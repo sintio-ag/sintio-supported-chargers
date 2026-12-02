@@ -1047,12 +1047,6 @@
           },
           {
             "countryCode": "CH",
-            "partyId": "360",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
-          },
-          {
-            "countryCode": "CH",
             "partyId": "XAX",
             "role": "EMSP",
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
@@ -1232,6 +1226,47 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_orig.svg"
+      },
+      {
+        "id": "energie-360",
+        "name": "Energie 360°",
+        "company": {
+          "legalName": "Energie 360° AG",
+          "street": "Aargauerstrasse 182",
+          "postalCode": "8048",
+          "city": "Zürich",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.energie360.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "360",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_orig.svg"
       }
     ]
   },
