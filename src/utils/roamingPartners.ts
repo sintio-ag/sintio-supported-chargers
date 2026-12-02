@@ -1,4 +1,12 @@
-import type { RoamingPartner } from "../types/roamingPartner";
+import type {
+  RoamingPartner,
+  RoamingPartnerBrand,
+} from "../types/roamingPartner";
+
+export type BrandEntry = {
+  brand: RoamingPartnerBrand;
+  partner: RoamingPartner;
+};
 
 // OCPI parties are only unique by country code + party id, e.g. "SE*ESP".
 export const partyKey = (countryCode: string, partyId: string) =>
@@ -13,20 +21,26 @@ export const parsePartyKey = (value: string): string | null => {
   return match ? partyKey(match[1], match[2]) : null;
 };
 
-export const buildPartyIndex = (partners: RoamingPartner[]) => {
-  const index = new Map<string, RoamingPartner>();
-  for (const partner of partners) {
-    for (const party of partner.parties) {
-      index.set(partyKey(party.countryCode, party.partyId), partner);
+// One entry per brand, together with the partner it belongs to
+export const flattenBrands = (partners: RoamingPartner[]): BrandEntry[] =>
+  partners.flatMap((partner) =>
+    partner.brands.map((brand) => ({ brand, partner })),
+  );
+
+export const buildPartyIndex = (entries: BrandEntry[]) => {
+  const index = new Map<string, BrandEntry>();
+  for (const entry of entries) {
+    for (const party of entry.brand.parties) {
+      index.set(partyKey(party.countryCode, party.partyId), entry);
     }
   }
   return index;
 };
 
-export const findPartnerByParty = (
-  index: Map<string, RoamingPartner>,
+export const findBrandByParty = (
+  index: Map<string, BrandEntry>,
   value: string,
-): RoamingPartner | undefined => {
+): BrandEntry | undefined => {
   const key = parsePartyKey(value);
   return key ? index.get(key) : undefined;
 };

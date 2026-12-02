@@ -1,12 +1,16 @@
 import { useMemo, useState } from "react";
 import useFetch from "../hooks/useFetch";
-import type { RoamingPartner } from "../types/roamingPartner";
+import type {
+  RoamingPartner,
+  RoamingPartnerBrand,
+} from "../types/roamingPartner";
 import AlertDanger from "../components/ui/AlertDanger";
 import Table from "../components/ui/Table";
 import Spinner from "../components/ui/Spinner";
 import {
   buildPartyIndex,
-  findPartnerByParty,
+  findBrandByParty,
+  flattenBrands,
   partyKey,
 } from "../utils/roamingPartners";
 
@@ -32,126 +36,146 @@ const RoamingPartners = () => {
 
   const [search, setSearch] = useState("");
 
-  const partyIndex = useMemo(
-    () => buildPartyIndex(roamingPartners ?? []),
+  const brandEntries = useMemo(
+    () => flattenBrands(roamingPartners ?? []),
     [roamingPartners],
+  );
+
+  const partyIndex = useMemo(
+    () => buildPartyIndex(brandEntries),
+    [brandEntries],
   );
 
   const headers = ["Logo", "Name", "Parties", "Roles", "Address", "Website"];
 
-  const getLogoForPartner = (partner: RoamingPartner) =>
-    partner.logos.find((entry) => entry.size === "100") || partner.logos[0];
+  const getLogoForBrand = (brand: RoamingPartnerBrand) =>
+    brand.logos.find((entry) => entry.size === "100") || brand.logos[0];
 
-  // A full party ID like "SE*ESP" or "SE-ESP" resolves to exactly one partner,
-  // anything else is a free text search over name, legal name, city and parties
+  // The brand is shown on its own, the partner only when it is a different company
+  const isSubBrand = (brand: RoamingPartnerBrand, partner: RoamingPartner) =>
+    brand.name !== partner.name;
+
+  // A full party ID like "SE*ESP" or "SE-ESP" resolves to exactly one brand,
+  // anything else is a free text search over names, city and parties
   const searchTerm = search.trim().toLowerCase();
   const partyMatch = searchTerm
-    ? findPartnerByParty(partyIndex, searchTerm)
+    ? findBrandByParty(partyIndex, searchTerm)
     : undefined;
-  const filteredPartners = partyMatch
+  const filteredEntries = partyMatch
     ? [partyMatch]
     : searchTerm
-      ? roamingPartners?.filter((partner) =>
+      ? brandEntries.filter(({ brand, partner }) =>
           [
+            brand.name,
             partner.name,
             partner.legalName,
             partner.city,
             partner.country,
-            ...partner.parties.map((party) =>
+            ...brand.parties.map((party) =>
               partyKey(party.countryCode, party.partyId),
             ),
           ].some((value) => value?.toLowerCase().includes(searchTerm)),
         )
-      : roamingPartners;
+      : brandEntries;
 
-  const content =
-    filteredPartners?.map((partner) => ({
-      Logo: (() => {
-        const logo = getLogoForPartner(partner);
+  const content = filteredEntries.map(({ brand, partner }) => ({
+    Logo: (() => {
+      const logo = getLogoForBrand(brand);
 
-        if (partner.logoUrlSvg) {
-          return (
-            <img
-              src={partner.logoUrlSvg}
-              alt={`${partner.name} logo`}
-              className="!my-0 h-[50px] w-[75px] object-contain"
-              loading="lazy"
-            />
-          );
-        }
-
-        if (!logo) {
-          return <span className="text-xs text-gray-400">No logo</span>;
-        }
-
+      if (brand.logoUrlSvg) {
         return (
-          <picture>
-            <source srcSet={logo.urlWebp} type="image/webp" />
-            <img
-              src={logo.urlPng}
-              alt={`${partner.name} logo`}
-              className="!my-0 h-[50px] w-[75px] object-contain"
-              loading="lazy"
-            />
-          </picture>
+          <img
+            src={brand.logoUrlSvg}
+            alt={`${brand.name} logo`}
+            className="!my-0 h-[50px] w-[75px] object-contain"
+            loading="lazy"
+          />
         );
-      })(),
-      Name: (
+      }
+
+      if (!logo) {
+        return <span className="text-xs text-gray-400">No logo</span>;
+      }
+
+      return (
+        <picture>
+          <source srcSet={logo.urlWebp} type="image/webp" />
+          <img
+            src={logo.urlPng}
+            alt={`${brand.name} logo`}
+            className="!my-0 h-[50px] w-[75px] object-contain"
+            loading="lazy"
+          />
+        </picture>
+      );
+    })(),
+    Name: (
+      <>
+        {brand.name}
+        {partner.status === "IN_PREPARATION" && (
+          <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
+            In preparation
+          </span>
+        )}
+        {isSubBrand(brand, partner) && (
+          <span className="block text-xs text-gray-500">
+            via {partner.name}
+          </span>
+        )}
+        {(brand.company?.legalName ?? partner.legalName) && (
+          <span className="block text-xs">
+            {brand.company?.legalName ?? partner.legalName}
+          </span>
+        )}
+      </>
+    ),
+    Parties: (
+      <>
+        {brand.parties.map((party) => (
+          <span
+            className="mb-1 flex items-center gap-2 whitespace-nowrap last:mb-0"
+            key={partyKey(party.countryCode, party.partyId)}
+          >
+            <Flag url={party.flagUrlSvg} code={party.countryCode} />
+            <code>{partyKey(party.countryCode, party.partyId)}</code>
+          </span>
+        ))}
+      </>
+    ),
+    Roles: brand.roles
+      .map((role) => (role === "EMSP" ? "eMSP" : role))
+      .join(", "),
+    // A sub-brand shows the address of its own company
+    Address: (() => {
+      const address = brand.company ?? partner;
+      return (
         <>
-          {partner.name}
-          {partner.status === "IN_PREPARATION" && (
-            <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
-              In preparation
-            </span>
-          )}
-          {partner.legalName && (
-            <span className="block text-xs">{partner.legalName}</span>
-          )}
-        </>
-      ),
-      Parties: (
-        <>
-          {partner.parties.map((party) => (
-            <span
-              className="mb-1 flex items-center gap-2 whitespace-nowrap last:mb-0"
-              key={partyKey(party.countryCode, party.partyId)}
-            >
-              <Flag url={party.flagUrlSvg} code={party.countryCode} />
-              <code>{partyKey(party.countryCode, party.partyId)}</code>
-              {party.name && (
-                <span className="text-xs text-gray-500">{party.name}</span>
-              )}
-            </span>
-          ))}
-        </>
-      ),
-      Roles: partner.roles
-        .map((role) => (role === "EMSP" ? "eMSP" : role))
-        .join(", "),
-      Address: (
-        <>
-          {partner.street && <span className="block">{partner.street}</span>}
+          {address.street && <span className="block">{address.street}</span>}
           <span className="block whitespace-nowrap">
-            {[partner.postalCode, partner.city].filter(Boolean).join(" ")}
+            {[address.postalCode, address.city].filter(Boolean).join(" ")}
           </span>
           <span className="block text-xs">
-            {countryNames.of(partner.country) ?? partner.country}
+            {countryNames.of(address.country) ?? address.country}
           </span>
         </>
-      ),
-      Website: partner.website?.startsWith("http") ? (
+      );
+    })(),
+    Website: (() => {
+      const website = brand.website ?? partner.website;
+      return website?.startsWith("http") ? (
         <a
-          href={partner.website}
+          href={website}
           target="_blank"
           rel="noopener noreferrer"
           className="text-sintio-dark-blue underline"
         >
-          {new URL(partner.website).hostname.replace(/^www\./, "")}
+          {new URL(website).hostname.replace(/^www\./, "")}
         </a>
       ) : (
-        partner.website
-      ),
-    })) || [];
+        website
+      );
+    })(),
+  }));
 
   return (
     <div className="max-w-screen-xxl prose mx-auto my-4 rounded-lg border bg-white p-6">
@@ -181,10 +205,10 @@ const RoamingPartners = () => {
         </li>
       </ul>
       <p>
-        A partner can also connect parties of other companies, so the name next
-        to a party shows the company it belongs to. Party IDs are assigned per
-        country by a national ID registration office. The registers are public,
-        e.g. the{" "}
+        A partner can also connect parties of other companies. These are shown
+        with their own name and logo and marked with the partner that connects
+        them (e.g. <em>via JOYA</em>). Party IDs are assigned per country by a
+        national ID registration office. The registers are public, e.g. the{" "}
         <a
           href="https://www.energieschweiz.ch/ladeinfrastruktur/werkzeuge/id-fuer-ladestationsbetreiber-cpo-und-ladeserviceanbieter-emp/schweizer-id-register/"
           target="_blank"
