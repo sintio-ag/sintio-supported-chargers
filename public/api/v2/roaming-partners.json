@@ -1047,12 +1047,6 @@
           },
           {
             "countryCode": "CH",
-            "partyId": "EWZ",
-            "role": "EMSP",
-            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
-          },
-          {
-            "countryCode": "CH",
             "partyId": "360",
             "role": "EMSP",
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
@@ -1197,6 +1191,47 @@
           }
         ],
         "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_orig.svg"
+      },
+      {
+        "id": "ewz",
+        "name": "ewz",
+        "company": {
+          "legalName": "Elektrizitätswerk der Stadt Zürich",
+          "street": "Tramstrasse 35",
+          "postalCode": "8050",
+          "city": "Zürich",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.ewz.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "EWZ",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_orig.svg"
       }
     ]
   },
