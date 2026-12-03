@@ -847,8 +847,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_orig.svg"
       },
       {
         "id": "connectned",
