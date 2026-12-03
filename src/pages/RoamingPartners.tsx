@@ -110,7 +110,7 @@ const RoamingPartners = () => {
 
       // Sub-brands are indented below their partner
       return isSubBrand(brand, partner) ? (
-        <div className="flex items-center gap-2 pl-6">
+        <div className="flex items-center gap-2 pl-12">
           <span aria-hidden="true" className="text-gray-300">
             ↳
           </span>
@@ -123,7 +123,7 @@ const RoamingPartners = () => {
     Name: (() => {
       const legalName = brand.company?.legalName ?? partner.legalName;
       return (
-        <div className={isSubBrand(brand, partner) ? "pl-6" : undefined}>
+        <div className={isSubBrand(brand, partner) ? "pl-12" : undefined}>
           {brand.name}
           {partner.status === "IN_PREPARATION" && (
             <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
