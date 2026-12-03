@@ -21,11 +21,28 @@ export const parsePartyKey = (value: string): string | null => {
   return match ? partyKey(match[1], match[2]) : null;
 };
 
-// One entry per brand, together with the partner it belongs to
+// A brand with another name than its partner is a sub-brand (e.g. TCS via JOYA)
+export const isSubBrand = (
+  brand: RoamingPartnerBrand,
+  partner: RoamingPartner,
+) => brand.name !== partner.name;
+
+const byName = (a: { name: string }, b: { name: string }) =>
+  a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+
+// One entry per brand, partners from A to Z, each followed by its sub-brands from A to Z
 export const flattenBrands = (partners: RoamingPartner[]): BrandEntry[] =>
-  partners.flatMap((partner) =>
-    partner.brands.map((brand) => ({ brand, partner })),
-  );
+  [...partners]
+    .sort(byName)
+    .flatMap((partner) =>
+      [...partner.brands]
+        .sort(
+          (a, b) =>
+            Number(isSubBrand(a, partner)) - Number(isSubBrand(b, partner)) ||
+            byName(a, b),
+        )
+        .map((brand) => ({ brand, partner })),
+    );
 
 export const buildPartyIndex = (entries: BrandEntry[]) => {
   const index = new Map<string, BrandEntry>();
