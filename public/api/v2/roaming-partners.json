@@ -624,7 +624,7 @@
     "vatId": null,
     "website": "https://deftpower.com",
     "roles": ["EMSP"],
-    "status": "IN_PREPARATION",
+    "status": "ACTIVE",
     "brands": [
       {
         "id": "deftpower",
