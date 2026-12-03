@@ -501,8 +501,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_orig.svg"
       },
       {
         "id": "arval",
@@ -647,15 +663,15 @@
         "id": "allego",
         "name": "Allego",
         "company": {
-          "legalName": "Allego",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Allego B.V.",
+          "street": "Westervoortsedijk 73",
+          "postalCode": "6827 AV",
+          "city": "Arnhem",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.allego.eu",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -673,14 +689,14 @@
         "name": "ANWB Energie B.V.",
         "company": {
           "legalName": "ANWB Energie B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Wassenaarseweg 220",
+          "postalCode": "2596 EC",
+          "city": "Den Haag",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.anwb.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -697,15 +713,15 @@
         "id": "athlon-car-lease-netherlands",
         "name": "Athlon Car Lease Netherlands B.V.",
         "company": {
-          "legalName": "Athlon Car Lease Netherlands B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Athlon Car Lease Nederland B.V.",
+          "street": "Veluwezoom 4",
+          "postalCode": "1327 AG",
+          "city": "Almere",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.athlon.com/nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -722,15 +738,15 @@
         "id": "avia-switzerland",
         "name": "Avia Switzerland",
         "company": {
-          "legalName": "Avia Switzerland",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "AVIA Vereinigung",
+          "street": "Badenerstrasse 329",
+          "postalCode": "8040",
+          "city": "Zürich",
           "country": "CH",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.avia.ch",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -740,22 +756,38 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_orig.svg"
       },
       {
         "id": "avia-nl",
         "name": "AVIA NL",
         "company": {
-          "legalName": "AVIA NL",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Coöperatie AVIA Nederland U.A.",
+          "street": "Birkstraat 108",
+          "postalCode": "3768 HL",
+          "city": "Soest",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.avia.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -797,15 +829,15 @@
         "id": "blink-charging-europe",
         "name": "Blink Charging Europe",
         "company": {
-          "legalName": "Blink Charging Europe",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Blink Charging Belgium N.V.",
+          "street": "Posthoflei 3 bus 4",
+          "postalCode": "2600",
+          "city": "Berchem",
           "country": "BE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://blinkcharging.com/en-be",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -823,14 +855,14 @@
         "name": "ConnectNed B.V.",
         "company": {
           "legalName": "ConnectNed B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "De Smalle Zijde 15",
+          "postalCode": "3903 LM",
+          "city": "Veenendaal",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.connectned.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -847,15 +879,15 @@
         "id": "edenred-mobility-france",
         "name": "Edenred Mobility France",
         "company": {
-          "legalName": "Edenred Mobility France",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Edenred France SAS",
+          "street": "16 Rue François Ory",
+          "postalCode": "92120",
+          "city": "Montrouge",
           "country": "FR",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.edenred.fr",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -873,14 +905,14 @@
         "name": "Edenred UTA Mobility S.r.l.",
         "company": {
           "legalName": "Edenred UTA Mobility S.r.l.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Via Giovanni Battista Pirelli 18",
+          "postalCode": "20124",
+          "city": "Milano",
           "country": "IT",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.edenreduta.it",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -897,15 +929,15 @@
         "id": "enercity",
         "name": "Enercity AG",
         "company": {
-          "legalName": "Enercity AG",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "enercity AG",
+          "street": "Glockseeplatz 1",
+          "postalCode": "30169",
+          "city": "Hannover",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.enercity.de",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -922,15 +954,15 @@
         "id": "e-on-de",
         "name": "E.ON DE",
         "company": {
-          "legalName": "E.ON DE",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "E.ON Energie Deutschland GmbH",
+          "street": "Arnulfstraße 203",
+          "postalCode": "80634",
+          "city": "München",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.eon.de",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -948,14 +980,14 @@
         "name": "Enviem",
         "company": {
           "legalName": "Enviem",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Stephensonstraat 25-27",
+          "postalCode": "3846 AK",
+          "city": "Harderwijk",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.enviem.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -972,15 +1004,15 @@
         "id": "essent",
         "name": "Essent",
         "company": {
-          "legalName": "Essent",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Essent Retail Energie B.V.",
+          "street": "Willemsplein 4",
+          "postalCode": "5211 AK",
+          "city": "'s-Hertogenbosch",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.essent.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -997,15 +1029,15 @@
         "id": "fastned",
         "name": "Fastned",
         "company": {
-          "legalName": "Fastned",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Fastned B.V.",
+          "street": "Amstelplein 44",
+          "postalCode": "1096 BC",
+          "city": "Amsterdam",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.fastnedcharging.com",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1022,15 +1054,15 @@
         "id": "fraikin",
         "name": "Fraikin",
         "company": {
-          "legalName": "Fraikin",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Fraikin France",
+          "street": "9-11 Rue du Débarcadère",
+          "postalCode": "92700",
+          "city": "Colombes",
           "country": "FR",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.fraikin.fr",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1072,15 +1104,15 @@
         "id": "greenchoice",
         "name": "Greenchoice",
         "company": {
-          "legalName": "Greenchoice",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Greenchoice B.V.",
+          "street": "Kruisplein 15",
+          "postalCode": "3014 DB",
+          "city": "Rotterdam",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.greenchoice.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1097,15 +1129,15 @@
         "id": "jolt-energy",
         "name": "Jolt Energy",
         "company": {
-          "legalName": "Jolt Energy",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Jolt Energy GmbH",
+          "street": "Baierbrunner Straße 23",
+          "postalCode": "81379",
+          "city": "München",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://jolt.energy",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1123,14 +1155,14 @@
         "name": "Justplugin",
         "company": {
           "legalName": "Justplugin",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "De Corridor 7",
+          "postalCode": "3621 ZA",
+          "city": "Breukelen",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://justplugin.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1148,14 +1180,14 @@
         "name": "Kia Connect GmbH",
         "company": {
           "legalName": "Kia Connect GmbH",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Theodor-Heuss-Allee 11",
+          "postalCode": "60486",
+          "city": "Frankfurt am Main",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.kia.com/de",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1173,14 +1205,14 @@
         "name": "Laadkompas B.V.",
         "company": {
           "legalName": "Laadkompas B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Koperstraat 1A",
+          "postalCode": "1362 JB",
+          "city": "Almere",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://laadkompas.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1197,15 +1229,15 @@
         "id": "leap24",
         "name": "Leap24",
         "company": {
-          "legalName": "Leap24",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Leap 24 B.V.",
+          "street": "Spoetnik 60",
+          "postalCode": "3824 MG",
+          "city": "Amersfoort",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://leap24.eu",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1223,14 +1255,14 @@
         "name": "D’Ieteren Energy",
         "company": {
           "legalName": "D’Ieteren Energy",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Maliestraat 50",
+          "postalCode": "1050",
+          "city": "Elsene",
           "country": "BE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.dieterenenergy.be",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1248,14 +1280,14 @@
         "name": "MAINGAU Energie GmbH",
         "company": {
           "legalName": "MAINGAU Energie GmbH",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Ringstraße 4-6",
+          "postalCode": "63179",
+          "city": "Obertshausen",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.maingau-energie.de",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1272,15 +1304,15 @@
         "id": "mbrella",
         "name": "Mbrella",
         "company": {
-          "legalName": "Mbrella",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Mbrella BV",
+          "street": "Kantersteen 12",
+          "postalCode": "1000",
+          "city": "Brussel",
           "country": "BE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.mbrella.eu",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1297,15 +1329,15 @@
         "id": "michelin-connected-fleet",
         "name": "Michelin Connected Fleet",
         "company": {
-          "legalName": "Michelin Connected Fleet",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Masternaut Limited (MICHELIN Connected Fleet)",
+          "street": "Priory Park, Great North Road, Aberford",
+          "postalCode": "LS25 3DF",
+          "city": "Leeds",
           "country": "GB",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://connectedfleet.michelin.com",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1322,15 +1354,15 @@
         "id": "norsk-elbilforening-ladeklubben",
         "name": "Norsk elbilforening / Ladeklubben",
         "company": {
-          "legalName": "Norsk elbilforening / Ladeklubben",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Norsk elbilforening",
+          "street": "Møllergata 16",
+          "postalCode": "0179",
+          "city": "Oslo",
           "country": "NO",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://elbil.no",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1372,15 +1404,15 @@
         "id": "sparki",
         "name": "Sparki B.V.",
         "company": {
-          "legalName": "Sparki B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "Sparki",
+          "street": "Kortrijksesteenweg 387",
+          "postalCode": "8530",
+          "city": "Harelbeke",
           "country": "BE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://sparki.be",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1397,15 +1429,15 @@
         "id": "stromnow",
         "name": "StromNow",
         "company": {
-          "legalName": "StromNow",
+          "legalName": "StromNow UG",
           "street": null,
           "postalCode": null,
-          "city": null,
+          "city": "Schönefeld",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://stromnow.com",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1422,15 +1454,15 @@
         "id": "tvm",
         "name": "TVM",
         "company": {
-          "legalName": "TVM",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "TVM-diensten B.V.",
+          "street": "Van Limburg Stirumstraat 250",
+          "postalCode": "7901 AW",
+          "city": "Hoogeveen",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.tvm.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1448,14 +1480,14 @@
         "name": "UNION TANK Eckstein GmbH & Co. KG",
         "company": {
           "legalName": "UNION TANK Eckstein GmbH & Co. KG",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Heinrich-Eckstein-Straße 1",
+          "postalCode": "63801",
+          "city": "Kleinostheim",
           "country": "DE",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.uta.com",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1473,14 +1505,14 @@
         "name": "Van Mossel Energy Services B.V.",
         "company": {
           "legalName": "Van Mossel Energy Services B.V.",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "street": "Jan Vestersstraat 1",
+          "postalCode": "5145 MA",
+          "city": "Waalwijk",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.vanmossel.nl",
         "roles": ["EMSP"],
         "parties": [
           {
@@ -1522,15 +1554,15 @@
         "id": "wex",
         "name": "WEX",
         "company": {
-          "legalName": "WEX",
-          "street": null,
-          "postalCode": null,
-          "city": null,
+          "legalName": "WEX Europe Services B.V.",
+          "street": "Spoorstraat 200",
+          "postalCode": "4811 BH",
+          "city": "Breda",
           "country": "NL",
           "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
           "vatId": null
         },
-        "website": null,
+        "website": "https://www.wexinc.com/nl-nl",
         "roles": ["EMSP"],
         "parties": [
           {
