@@ -11,6 +11,7 @@ import {
   buildPartyIndex,
   findBrandByParty,
   flattenBrands,
+  isSubBrand,
   partyKey,
 } from "../utils/roamingPartners";
 
@@ -51,10 +52,6 @@ const RoamingPartners = () => {
   const getLogoForBrand = (brand: RoamingPartnerBrand) =>
     brand.logos.find((entry) => entry.size === "100") || brand.logos[0];
 
-  // The brand is shown on its own, the partner only when it is a different company
-  const isSubBrand = (brand: RoamingPartnerBrand, partner: RoamingPartner) =>
-    brand.name !== partner.name;
-
   // A full party ID like "SE*ESP" or "SE-ESP" resolves to exactly one brand,
   // anything else is a free text search over names, city and parties
   const searchTerm = search.trim().toLowerCase();
@@ -80,39 +77,53 @@ const RoamingPartners = () => {
 
   const content = filteredEntries.map(({ brand, partner }) => ({
     Logo: (() => {
-      const logo = getLogoForBrand(brand);
+      const cell = (() => {
+        const logo = getLogoForBrand(brand);
 
-      if (brand.logoUrlSvg) {
+        if (brand.logoUrlSvg) {
+          return (
+            <img
+              src={brand.logoUrlSvg}
+              alt={`${brand.name} logo`}
+              className="!my-0 h-[50px] w-[75px] object-contain"
+              loading="lazy"
+            />
+          );
+        }
+
+        if (!logo) {
+          return <span className="text-xs text-gray-400">No logo</span>;
+        }
+
         return (
-          <img
-            src={brand.logoUrlSvg}
-            alt={`${brand.name} logo`}
-            className="!my-0 h-[50px] w-[75px] object-contain"
-            loading="lazy"
-          />
+          <picture>
+            <source srcSet={logo.urlWebp} type="image/webp" />
+            <img
+              src={logo.urlPng}
+              alt={`${brand.name} logo`}
+              className="!my-0 h-[50px] w-[75px] object-contain"
+              loading="lazy"
+            />
+          </picture>
         );
-      }
+      })();
 
-      if (!logo) {
-        return <span className="text-xs text-gray-400">No logo</span>;
-      }
-
-      return (
-        <picture>
-          <source srcSet={logo.urlWebp} type="image/webp" />
-          <img
-            src={logo.urlPng}
-            alt={`${brand.name} logo`}
-            className="!my-0 h-[50px] w-[75px] object-contain"
-            loading="lazy"
-          />
-        </picture>
+      // Sub-brands are indented below their partner
+      return isSubBrand(brand, partner) ? (
+        <div className="flex items-center gap-2 pl-12">
+          <span aria-hidden="true" className="text-gray-300">
+            ↳
+          </span>
+          {cell}
+        </div>
+      ) : (
+        cell
       );
     })(),
     Name: (() => {
       const legalName = brand.company?.legalName ?? partner.legalName;
       return (
-        <>
+        <div className={isSubBrand(brand, partner) ? "pl-12" : undefined}>
           {brand.name}
           {partner.status === "IN_PREPARATION" && (
             <span className="ml-2 whitespace-nowrap rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-800">
@@ -128,7 +139,7 @@ const RoamingPartners = () => {
           {legalName && legalName !== brand.name && (
             <span className="block text-xs">{legalName}</span>
           )}
-        </>
+        </div>
       );
     })(),
     Parties: (
