@@ -681,8 +681,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_orig.svg"
       },
       {
         "id": "anwb-energie",
@@ -706,8 +722,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_orig.svg"
       },
       {
         "id": "athlon-car-lease-netherlands",
@@ -731,8 +763,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_orig.svg"
       },
       {
         "id": "avia-switzerland",
@@ -797,8 +845,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_orig.svg"
       },
       {
         "id": "berkman-mobility-card",
@@ -822,7 +886,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -888,7 +973,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -913,8 +1019,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_orig.svg"
       },
       {
         "id": "edenred-uta-mobility",
@@ -938,8 +1060,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_orig.svg"
       },
       {
         "id": "enercity",
@@ -963,8 +1101,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_orig.svg"
       },
       {
         "id": "e-on-de",
@@ -1054,8 +1208,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_orig.svg"
       },
       {
         "id": "fastned",
@@ -1120,8 +1290,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_orig.svg"
       },
       {
         "id": "general-motors",
@@ -1186,8 +1372,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_orig.svg"
       },
       {
         "id": "jolt-energy",
@@ -1211,8 +1413,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_orig.svg"
       },
       {
         "id": "justplugin",
@@ -1236,8 +1454,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_orig.svg"
       },
       {
         "id": "kia-connect",
@@ -1302,7 +1536,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -1368,7 +1623,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -1393,8 +1669,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_orig.svg"
       },
       {
         "id": "mbrella",
@@ -1418,8 +1710,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_orig.svg"
       },
       {
         "id": "michelin-connected-fleet",
@@ -1443,8 +1751,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_orig.svg"
       },
       {
         "id": "norsk-elbilforening-ladeklubben",
@@ -1468,8 +1792,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_orig.svg"
       },
       {
         "id": "avia-france",
@@ -1493,8 +1833,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_orig.svg"
       },
       {
         "id": "sparki",
@@ -1518,8 +1874,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_orig.svg"
       },
       {
         "id": "stromnow",
@@ -1543,7 +1915,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -1568,8 +1961,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_orig.svg"
       },
       {
         "id": "union-tank-eckstein",
@@ -1593,8 +2002,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_orig.svg"
       },
       {
         "id": "van-mossel-energy-services",
@@ -1618,8 +2043,24 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
-        "logoUrlSvg": null
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_orig.svg"
       },
       {
         "id": "wattiqo",
@@ -1643,7 +2084,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       },
       {
@@ -1668,7 +2130,28 @@
             "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
           }
         ],
-        "logos": [],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
         "logoUrlSvg": null
       }
     ]
