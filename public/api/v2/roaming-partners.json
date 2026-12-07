@@ -60,7 +60,7 @@
     "vatId": null,
     "website": "https://www.autosense.ch",
     "roles": ["EMSP"],
-    "status": "IN_PREPARATION",
+    "status": "ACTIVE",
     "brands": [
       {
         "id": "autosense",
