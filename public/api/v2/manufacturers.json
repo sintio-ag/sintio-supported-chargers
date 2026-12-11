@@ -245,6 +245,59 @@
     ]
   },
   {
+    "id": "ambibox",
+    "name": "Ambibox GmbH",
+    "chargePointVendor": [
+      "Ambibox"
+    ],
+    "websiteUrl": "https://www.ambibox.de",
+    "chargerManagementUrl": null,
+    "statusPageUrl": null,
+    "globalSupportUrl": null,
+    "supportByCountry": [
+      {
+        "country": "Germany",
+        "countryCode": "DE",
+        "supportCompanies": [
+          {
+            "id": "ambibox-gmbh",
+            "company": "Ambibox GmbH",
+            "websiteUrl": "https://www.ambibox.de",
+            "email": "info@ambibox.de",
+            "phone": "+4961316339020"
+          }
+        ]
+      }
+    ],
+    "logos": [
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_50.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_50.webp",
+        "size": "50"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_100.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_100.webp",
+        "size": "100"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_500.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_500.webp",
+        "size": "500"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_1000.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_1000.webp",
+        "size": "1000"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_2000.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-logo_2000.webp",
+        "size": "2000"
+      }
+    ]
+  },
+  {
     "id": "bender",
     "name": "Bender GmbH & Co. KG",
     "chargePointVendor": [

@@ -446,6 +446,53 @@
     ]
   },
   {
+    "id": "ambibox-ambicharge-11-kw-home-bidi-dc",
+    "manufacturerId": "ambibox",
+    "chargePointVendor": "Ambibox",
+    "chargePointModel": [
+      "ambiCHARGE11kW"
+    ],
+    "globalMeter": false,
+    "meterClass": "-",
+    "ocpp": {
+      "remoteStartBeforePlugIn": false
+    },
+    "connectors": [
+      {
+        "connectorId": 1,
+        "standard": "IEC_62196_T2_COMBO",
+        "format": "CABLE",
+        "powerType": "DC",
+        "voltage": 500,
+        "amperage": 30,
+        "maxElectricPower": 10500,
+        "imageUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/connectors/ev-plug-iec-62196-t2-combo.svg"
+      }
+    ],
+    "images": [
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_orig.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_orig.webp",
+        "size": "original"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_500.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_500.webp",
+        "size": "500"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_100.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_100.webp",
+        "size": "100"
+      },
+      {
+        "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_50.png",
+        "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/ambibox/ambibox-ambicharge-home_50.webp",
+        "size": "50"
+      }
+    ]
+  },
+  {
     "id": "bender-controller",
     "manufacturerId": "bender",
     "chargePointVendor": "Bender GmbH Co. KG",
