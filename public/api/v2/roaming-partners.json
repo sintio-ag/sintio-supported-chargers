@@ -3064,6 +3064,55 @@
     ]
   },
   {
+    "id": "nrg",
+    "name": "NRG",
+    "legalName": "NRG Group",
+    "street": "Transformatorweg 104",
+    "postalCode": "1014 AK",
+    "city": "Amsterdam",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": "NL861150132B01",
+    "website": "https://nrggroup.nl",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "nrg",
+        "name": "NRG",
+        "company": null,
+        "website": "https://nrggroup.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "SGM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_orig.svg"
+      }
+    ]
+  },
+  {
     "id": "octopus-electroverse",
     "name": "Octopus Electroverse",
     "legalName": "Octopus Electroverse Limited",
