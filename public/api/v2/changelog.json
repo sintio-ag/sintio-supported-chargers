@@ -53,6 +53,188 @@
     }
   },
   {
+    "version": "3.38",
+    "date": "2026-12-01",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added an **installation panel on the public map**: clicking a pin lists every charge point, grouped by charger, with charger images and connector details. The selected pin stays centred next to the panel.",
+          "Added the **organization logo on the public map** of a white-label subdomain.",
+          "Added a **request change** dialog for an org user's details."
+        ],
+        "enhancements": [
+          "Made the **RFID badge optional** when creating an org user.",
+          "Limited the **depositor name, street and city** to 70 characters.",
+          "Collapsed **third-party subscriptions** on the charger detail page after 3 items.",
+          "Showed the **installation subscription name** instead of \"View subscription\", or \"NA\" when there is none.",
+          "Put the **charging sessions table columns** in the personal space in the same order as in the organization space.",
+          "Showed the **charger identifier** under the charger name in the group chargers table."
+        ],
+        "bugfixes": [
+          "Fixed the **8-day connectivity chart** tooltip end date, and matched its arrows to the tariff and carousel arrows.",
+          "Fixed the **org user search** header shifting on error, and placed the link icon next to the username.",
+          "Changed \"dynamic\" to **\"imported\"** in the admin imported tariff flow.",
+          "Added a gap between the **no-installation bar** and the charger image in the chargers list.",
+          "Wrapped long **emails in the technical contacts tables** instead of cutting them off."
+        ],
+        "chores": [
+          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.14",
+    "date": "2026-12-01",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **free charging**: when public charging is free, users start without a payment method. A free banner shows on the start and thank-you pages, prices are hidden during the session, and the flow mentions the live session link instead of a receipt."
+        ],
+        "enhancements": [
+          "Made the **payment method tabs** switch without a page reload and stay in place.",
+          "Kept the **payment logos** readable on small screens.",
+          "Showed only the **wallets the browser supports** in the wallet tab, even when the page opens on the TWINT tab.",
+          "Focused the **email field** on page load and after a tab change, including on PIN chargers, without showing a validation error."
+        ],
+        "chores": [
+          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.37",
+    "date": "2026-11-17",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a public **installations map** with filter chips.",
+          "Added **future tariff rates** to the charger tariff info for org admins and users, browsable with next/previous arrows.",
+          "Added **dynamic (imported) tariff** creation in the Sintio admin space.",
+          "Added **Initiate handshake** with a roaming partner for Sintio admins, with an initial sync retry and masked Token A."
+        ],
+        "enhancements": [
+          "Showed the **installation name** in the group details chargers table and its search placeholder.",
+          "Added a **transaction type** column to the personal dashboard sessions table and CSV export.",
+          "Showed the **Users** sidebar entry only for organizations with user management, and limited **user search** to exact email."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.13",
+    "date": "2026-11-17",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **create support ticket** from the support and error pages, offered only for Sintio support contacts."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.36",
+    "date": "2026-11-04",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **charger selection step** to onboarding, reached from Step 1: connector selector with Private / Public / Roaming status, radio selection, and a \"Recommended by admin\" highlight via a \"?charger=\" link.",
+          "Added **onboarding empty states** for no chargers, inactive location, unknown code and load failure, plus a \"Can't find your charger?\" help dialog.",
+          "Added **global tariffs** to the org tariffs list with Roaming / Global badges, a power utility column and a roaming chargers count column.",
+          "Added **global tariffs** to installation tariff fields with a Global badge, a \"Show global tariffs\" checkbox and a \"What are global tariffs?\" dialog; the roaming field lists global roaming tariffs only.",
+          "Replaced subscription tabs with **stacked subscription sections**; additional subscriptions show a translated type badge and no tick icons."
+        ],
+        "bugfixes": [
+          "Fixed charger details saving with an empty **access type**; assigning an installation or group from the charger list now shows a readable error.",
+          "Fixed **long names** overflowing on admin installation detail cards and breaking mid-word on subscription cards.",
+          "Fixed **slow tab switching**: tabs switch instantly, with a loading bar on the admin chargers list."
+        ],
+        "enhancements": [
+          "Made **global tariff details** read-only for org admins, titled \"Tariff details\", with badge and power utility shown.",
+          "Switched **tariff info tabs** to standard horizontal tabs.",
+          "Showed **EVSE ID** as a pill on the charger QR code download."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.12",
+    "date": "2026-11-04",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **remote start before plug-in** for flagged chargers: start from Available, skip the connect-cable step, and prompt to plug in once accepted."
+        ],
+        "bugfixes": [
+          "Fixed **failed payment** after start leaving the waiting dialog open; the payment error now shows for retry, and the session link redirects to the payment page."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.35.1",
+    "date": "2026-10-23",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "bugfixes": [
+          "Fixed **long tariff names** overlapping each other in the admin installation details header.",
+          "Fixed **technical contacts search box** overlapping the tab headings on admin installation details.",
+          "Fixed **connection and status badges** wrapping mid-word on admin installation details."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.35",
+    "date": "2026-10-22",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **power utility** to global tariffs, listing only active utilities.",
+          "Added **onboarding flyer** download on the installation detail page.",
+          "Added **physical reference per connector** for OCPI partners.",
+          "Added a **refresh credentials** button.",
+          "Added helper text explaining the **download language** of the QR code and flyer.",
+          "Added **tab scrolling** when tabs overflow on non-responsive screens."
+        ],
+        "bugfixes": [
+          "Fixed **charger tabs** showing incomplete data; tabs now split by resolved connector status, and connector-less chargers stay in Operative.",
+          "Fixed typed **power utility** being lost on blur, and added an unsaved-changes warning.",
+          "Fixed **flyer installation lookup** failures.",
+          "Fixed **'Not eligible'** text alignment.",
+          "Fixed **physical reference** helper text showing alongside validation errors.",
+          "Fixed the **logger** dropping falsy payloads."
+        ],
+        "enhancements": [
+          "Improved the **connector dialog** layout, grouping EVSE ID, physical reference, connector type and technical values into cards.",
+          "Updated the **sidebar layout** in responsive view."
+        ]
+      }
+    }
+  },
+  {
+    "version": "3.11.2",
+    "date": "2026-10-22",
+    "category": "public",
+    "sections": {
+      "en": {
+        "chores": [
+          "Updated the **charging response schema** with optional EVSE ID and physical reference fields.",
+          "Updated the **shared logger** to keep falsy payloads."
+        ]
+      }
+    }
+  },
+  {
     "version": "2.9.0",
     "date": "2026-10-19",
     "category": "mobile",

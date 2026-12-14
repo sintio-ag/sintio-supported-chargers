@@ -356,73 +356,73 @@ function ApiDocumentation() {
       <ul>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_50.png"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_50.png"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_50.png
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_50.png
           </a>{" "}
           (1.99 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_50.webp"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_50.webp"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_50.webp
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_50.webp
           </a>{" "}
           (824 B)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_100.png"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_100.png"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_100.png
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_100.png
           </a>{" "}
           (3.65 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_100.webp"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_100.webp"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_100.webp
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_100.webp
           </a>{" "}
           (1.67 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_500.png"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_500.png"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_500.png
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_500.png
           </a>{" "}
           (38.78 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_500.webp"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_500.webp"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_500.webp
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_500.webp
           </a>{" "}
           (10.58 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_orig.png"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_orig.png"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_orig.png
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_orig.png
           </a>{" "}
           (247.51 kB)
         </li>
         <li>
           <a
-            href="https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_orig.webp"
+            href="https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_orig.webp"
             target="_blank"
           >
-            https://sintio-ag.github.io/sintio-supported-chargers/img/default/default-charger_orig.webp
+            https://sintio-ag.github.io/sintio-supported-chargers/img/chargers/default/default-charger_orig.webp
           </a>{" "}
           (32.39 kB)
         </li>
@@ -520,6 +520,298 @@ function ApiDocumentation() {
                   <strong>phone</strong> (string): The support phone number.
                 </li>
               </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <h2>Power Utilities</h2>
+      <p>
+        <code>GET</code>{" "}
+        <a
+          href="https://sintio-ag.github.io/sintio-supported-chargers/api/v2/power-utilities.json"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          https://sintio-ag.github.io/sintio-supported-chargers/api/v2/power-utilities.json
+        </a>
+      </p>
+      <p>
+        Swiss power utilities (Energieversorgungsunternehmen) that supply
+        electricity to end customers. Unlike a pure list of grid operators, this
+        list only contains companies selling electricity to end customers. It
+        combines the ElCom data on electricity tariffs with the VSE identifiers.
+        The power utility object returned by the API contains the following
+        fields:
+      </p>
+      <ul>
+        <li>
+          <strong>id</strong> (string): A unique identifier for the power
+          utility. It is also the name of the utility's image folder.
+        </li>
+        <li>
+          <strong>elcomId</strong> (number): The operator number assigned by
+          ElCom.
+        </li>
+        <li>
+          <strong>vse</strong> (array of objects): The VSE identifiers of the
+          power utility. A power utility can have several identifiers; the array
+          is empty if none is known. Each entry includes:
+          <ul>
+            <li>
+              <strong>vseId</strong> (number): The VSE number (e.g.{" "}
+              <code>101170</code>).
+            </li>
+            <li>
+              <strong>identifier</strong> (string): The full identifier (e.g.{" "}
+              <code>101170 12345</code>).
+            </li>
+            <li>
+              <strong>name</strong> (string): The name registered with the VSE,
+              which can differ from the ElCom name.
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>name</strong> (string): The official name of the power
+          utility.
+        </li>
+        <li>
+          <strong>nameAddition</strong> (string or null): Additional name line,
+          e.g. a department or a <code>c/o</code> address.
+        </li>
+        <li>
+          <strong>uid</strong> (string or null): The Swiss business
+          identification number (e.g. <code>CHE-105.981.944</code>).
+        </li>
+        <li>
+          <strong>street</strong> (string or null): The street and house number.
+        </li>
+        <li>
+          <strong>postalCode</strong> (string or null): The postal code.
+        </li>
+        <li>
+          <strong>city</strong> (string or null): The city.
+        </li>
+        <li>
+          <strong>website</strong> (string or null): The website of the power
+          utility.
+        </li>
+        <li>
+          <strong>status</strong> (string): <code>ACTIVE</code> or{" "}
+          <code>NO_TARIFFS_2027</code> if the power utility has not published
+          any tariffs for 2027.
+        </li>
+        <li>
+          <strong>comment</strong> (string or null): Additional information,
+          e.g. about mergers or former names (in German).
+        </li>
+        <li>
+          <strong>logos</strong> (array of objects): Collection of logo assets
+          for the power utility. Not every power utility has a logo; the array
+          is empty in that case. Logos are located in{" "}
+          <code>img/power-utilities/&#123;id&#125;/</code>. Each logo includes:
+          <ul>
+            <li>
+              <strong>urlPng</strong> (string): Direct URL to the PNG logo.
+            </li>
+            <li>
+              <strong>urlWebp</strong> (string): Direct URL to the WebP logo.
+            </li>
+            <li>
+              <strong>size</strong> (string): The width of the asset in pixels
+              (50, 100, 500), or <code>orig</code> for the unscaled original.
+              The <code>orig</code> entry only exists for logos whose original
+              is a pixel graphic.
+            </li>
+          </ul>
+        </li>
+        <li>
+          <strong>logoUrlSvg</strong> (string or null): Direct URL to the SVG
+          logo, or null if the original is only available as a pixel graphic or
+          there is no logo.
+        </li>
+      </ul>
+      <p>
+        Flags are located in <code>img/flags/&#123;code&#125;.svg</code> with
+        the lowercase ISO 3166-1 alpha-2 code, e.g.{" "}
+        <code>img/flags/ch.svg</code>. They come from{" "}
+        <a
+          href="https://github.com/lipis/flag-icons"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          flag-icons
+        </a>{" "}
+        (MIT license).
+      </p>
+      <h2>Roaming Partners</h2>
+      <p>
+        <code>GET</code>{" "}
+        <a
+          href="https://sintio-ag.github.io/sintio-supported-chargers/api/v2/roaming-partners.json"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          https://sintio-ag.github.io/sintio-supported-chargers/api/v2/roaming-partners.json
+        </a>
+      </p>
+      <p>
+        OCPI roaming partners of Sintio, active and in preparation. The data has
+        three levels:
+      </p>
+      <ul>
+        <li>
+          <strong>Partner</strong>: The company Sintio has the roaming contract
+          and connection with.
+        </li>
+        <li>
+          <strong>Brand</strong>: What drivers see, with its own name and logo.
+          Every partner has at least one brand. A partner can connect brands of
+          other companies, e.g. JOYA connects several Swiss eMSPs.
+        </li>
+        <li>
+          <strong>Party</strong>: An OCPI party (country code and party ID).
+          Every party belongs to exactly one brand.
+        </li>
+      </ul>
+      <p>
+        To find the name and logo for a party, build a lookup from{" "}
+        <code>countryCode*partyId</code> to the brand over all entries in{" "}
+        <code>brands[].parties</code>. A party is only unique by country code
+        and party ID together, never by the party ID alone. The roaming partner
+        object returned by the API contains the following fields:
+      </p>
+      <ul>
+        <li>
+          <strong>id</strong> (string): A unique identifier for the roaming
+          partner.
+        </li>
+        <li>
+          <strong>name</strong> (string): The common name of the roaming
+          partner.
+        </li>
+        <li>
+          <strong>legalName</strong> (string or null): The name of the legal
+          entity.
+        </li>
+        <li>
+          <strong>street</strong> (string or null): The street and house number
+          of the legal entity.
+        </li>
+        <li>
+          <strong>postalCode</strong> (string or null): The postal code.
+        </li>
+        <li>
+          <strong>city</strong> (string or null): The city.
+        </li>
+        <li>
+          <strong>country</strong> (string): The country of the legal entity as
+          ISO 3166-1 alpha-2 code. It can differ from the country codes of the
+          parties.
+        </li>
+        <li>
+          <strong>countryFlagUrlSvg</strong> (string): Direct URL to the SVG
+          flag of <code>country</code> (aspect ratio 4:3).
+        </li>
+        <li>
+          <strong>vatId</strong> (string or null): The VAT or tax identification
+          number of the legal entity.
+        </li>
+        <li>
+          <strong>website</strong> (string or null): The website of the roaming
+          partner.
+        </li>
+        <li>
+          <strong>roles</strong> (array of strings): The OCPI roles of all
+          parties of the partner, e.g. <code>EMSP</code> or <code>CPO</code>.
+        </li>
+        <li>
+          <strong>status</strong> (string): <code>ACTIVE</code> if roaming with
+          the partner is live, <code>IN_PREPARATION</code> if the connection is
+          being set up and drivers of the partner cannot charge yet. It applies
+          to all brands of the partner. More values may be added in the future,
+          so ignore unknown ones.
+        </li>
+        <li>
+          <strong>brands</strong> (array of objects): The brands of the partner,
+          at least one. Each brand includes:
+          <ul>
+            <li>
+              <strong>id</strong> (string): A unique identifier for the brand
+              over all partners. It is also the name of the brand's image
+              folder. The main brand of a partner usually has the same id as the
+              partner.
+            </li>
+            <li>
+              <strong>name</strong> (string): The name shown to drivers.
+            </li>
+            <li>
+              <strong>company</strong> (object or null): The legal entity behind
+              the brand if it is not the partner itself, e.g. TCS connected
+              through JOYA. Null if the brand belongs to the partner, then the
+              legal details of the partner apply. The object includes{" "}
+              <code>legalName</code> (string), <code>street</code>,{" "}
+              <code>postalCode</code>, <code>city</code> (string or null),{" "}
+              <code>country</code> (string, ISO 3166-1 alpha-2),{" "}
+              <code>countryFlagUrlSvg</code> (string) and <code>vatId</code>{" "}
+              (string or null), with the same meaning as on the partner.
+            </li>
+            <li>
+              <strong>website</strong> (string or null): The website of the
+              brand.
+            </li>
+            <li>
+              <strong>roles</strong> (array of strings): The OCPI roles of the
+              parties of the brand.
+            </li>
+            <li>
+              <strong>parties</strong> (array of objects): The OCPI parties of
+              the brand. Each combination of country code and party ID appears
+              only once in the whole list. Each party includes:
+              <ul>
+                <li>
+                  <strong>countryCode</strong> (string): The OCPI country code
+                  (ISO 3166-1 alpha-2), e.g. <code>SE</code>.
+                </li>
+                <li>
+                  <strong>partyId</strong> (string): The OCPI party ID with
+                  three characters, e.g. <code>ESP</code>.
+                </li>
+                <li>
+                  <strong>role</strong> (string): The OCPI role of this party,
+                  e.g. <code>EMSP</code>.
+                </li>
+                <li>
+                  <strong>flagUrlSvg</strong> (string): Direct URL to the SVG
+                  flag of <code>countryCode</code> (aspect ratio 4:3).
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>logos</strong> (array of objects): Collection of logo
+              assets for the brand. The array is empty if there is no logo.
+              Logos are located in{" "}
+              <code>img/roaming-partners/&#123;brandId&#125;/</code>. Each logo
+              includes:
+              <ul>
+                <li>
+                  <strong>urlPng</strong> (string): Direct URL to the PNG logo.
+                </li>
+                <li>
+                  <strong>urlWebp</strong> (string): Direct URL to the WebP
+                  logo.
+                </li>
+                <li>
+                  <strong>size</strong> (string): The width of the asset in
+                  pixels (50, 100, 500), or <code>orig</code> for the unscaled
+                  original.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>logoUrlSvg</strong> (string or null): Direct URL to the
+              SVG logo, or null if the original is only available as a pixel
+              graphic or there is no logo.
             </li>
           </ul>
         </li>

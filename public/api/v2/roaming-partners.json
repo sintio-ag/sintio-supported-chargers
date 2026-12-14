@@ -1,0 +1,3458 @@
+[
+  {
+    "id": "and-charge",
+    "name": "&Charge",
+    "legalName": "&Charge GmbH",
+    "street": "c/o k1 BusinessClub, Neue Rothofstraße 13-19",
+    "postalCode": "60313",
+    "city": "Frankfurt am Main",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE326515902",
+    "website": "https://and-charge.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "and-charge",
+        "name": "&Charge",
+        "company": null,
+        "website": "https://and-charge.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "AND",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/and-charge/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "autosense",
+    "name": "autoSense",
+    "legalName": "autoSense AG",
+    "street": "Badenerstrasse 141",
+    "postalCode": "8004",
+    "city": "Zürich",
+    "country": "CH",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+    "vatId": null,
+    "website": "https://www.autosense.ch",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "autosense",
+        "name": "autoSense",
+        "company": null,
+        "website": "https://www.autosense.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "AUS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/autosense/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "bfe",
+    "name": "Bundesamt für Energie",
+    "legalName": "Bundesamt für Energie",
+    "street": "Pulverstrasse 13",
+    "postalCode": "3063",
+    "city": "Ittigen",
+    "country": "CH",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+    "vatId": null,
+    "website": "https://www.ich-tanke-strom.ch",
+    "roles": ["NAP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "bfe",
+        "name": "Bundesamt für Energie",
+        "company": null,
+        "website": "https://www.ich-tanke-strom.ch",
+        "roles": ["NAP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "BFE",
+            "role": "NAP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/bfe/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "blulinc",
+    "name": "Blulinc",
+    "legalName": "Blulinc NV",
+    "street": "Booiebos 8a",
+    "postalCode": "9031",
+    "city": "Gent",
+    "country": "BE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+    "vatId": "BE0775669111",
+    "website": "https://www.blulinc.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "blulinc",
+        "name": "Blulinc",
+        "company": null,
+        "website": "https://www.blulinc.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "BLU",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          },
+          {
+            "countryCode": "BE",
+            "partyId": "STX",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          },
+          {
+            "countryCode": "BE",
+            "partyId": "BCM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blulinc/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "charge-it-up",
+    "name": "Charge It Up",
+    "legalName": "Charge It Up BV",
+    "street": "Jean Monnetpark 51",
+    "postalCode": "7336 BB",
+    "city": "Apeldoorn",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": "NL865581988B01",
+    "website": "https://www.charge-it-up.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "charge-it-up",
+        "name": "Charge It Up",
+        "company": null,
+        "website": "https://www.charge-it-up.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "CIU",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "chargefinder",
+    "name": "ChargeFinder",
+    "legalName": "ChargeFinder Inc.",
+    "street": "836 Westmount Dr",
+    "postalCode": "90069-4610",
+    "city": "West Hollywood, CA",
+    "country": "US",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/us.svg",
+    "vatId": "93-4504918",
+    "website": "https://www.chargefinder.com",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "chargefinder",
+        "name": "ChargeFinder",
+        "company": null,
+        "website": "https://www.chargefinder.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "SE",
+            "partyId": "CHF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg"
+          },
+          {
+            "countryCode": "SE",
+            "partyId": "CFR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargefinder/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "chargemap",
+    "name": "Chargemap",
+    "legalName": "Chargemap SAS",
+    "street": "7 allée Cérès",
+    "postalCode": "67200",
+    "city": "Strasbourg",
+    "country": "FR",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+    "vatId": "FR37809844731",
+    "website": "https://chargemap.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "chargemap",
+        "name": "Chargemap",
+        "company": null,
+        "website": "https://chargemap.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "CMP",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargemap/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "chargepoint",
+    "name": "ChargePoint",
+    "legalName": "ChargePoint Austria GmbH",
+    "street": "Salzburger Straße 26",
+    "postalCode": "5550",
+    "city": "Radstadt",
+    "country": "AT",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg",
+    "vatId": "ATU68066335",
+    "website": "https://www.chargepoint.com",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "chargepoint",
+        "name": "ChargePoint",
+        "company": null,
+        "website": "https://www.chargepoint.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "AT",
+            "partyId": "HTB",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg"
+          },
+          {
+            "countryCode": "DE",
+            "partyId": "C00",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          },
+          {
+            "countryCode": "NL",
+            "partyId": "CPI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          },
+          {
+            "countryCode": "NL",
+            "partyId": "ALD",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          },
+          {
+            "countryCode": "AT",
+            "partyId": "OIS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg"
+          },
+          {
+            "countryCode": "AT",
+            "partyId": "OMS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/at.svg"
+          },
+          {
+            "countryCode": "NL",
+            "partyId": "Q93",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargepoint/logo_orig.svg"
+      },
+      {
+        "id": "omv-petrom",
+        "name": "OMV Petrom",
+        "company": {
+          "legalName": "OMV Petrom S.A.",
+          "street": "Strada Coralilor 22",
+          "postalCode": "013329",
+          "city": "Bucharest",
+          "country": "RO",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg",
+          "vatId": null
+        },
+        "website": "https://www.omvpetrom.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "RO",
+            "partyId": "PET",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
+          },
+          {
+            "countryCode": "RO",
+            "partyId": "OMV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ro.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/omv-petrom/logo_orig.svg"
+      },
+      {
+        "id": "q8",
+        "name": "Q8",
+        "company": {
+          "legalName": "Kuwait Petroleum (Belgium) NV",
+          "street": "Desguinlei 100, bus 8",
+          "postalCode": "2018",
+          "city": "Antwerpen",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://www.q8.be",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "Q8E",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/q8/logo_orig.svg"
+      },
+      {
+        "id": "arval",
+        "name": "Arval",
+        "company": {
+          "legalName": "Arval (Schweiz) AG",
+          "street": "Suurstoffi 22",
+          "postalCode": "6343",
+          "city": "Rotkreuz",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.arval.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "ES",
+            "partyId": "AVC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/arval/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "chargeprice",
+    "name": "Chargeprice",
+    "legalName": "Chargeprice SAS",
+    "street": "26 rue des côteaux",
+    "postalCode": "50870",
+    "city": "Tirepied sur Sée",
+    "country": "FR",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+    "vatId": "FR17882529993",
+    "website": "https://www.chargeprice.app",
+    "roles": ["NSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "chargeprice",
+        "name": "Chargeprice",
+        "company": null,
+        "website": "https://www.chargeprice.app",
+        "roles": ["NSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "CMB",
+            "role": "NSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/chargeprice/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "deftpower",
+    "name": "Deftpower",
+    "legalName": "Deftpower B.V.",
+    "street": "Westervoortsedijk 73, Gebouw KB, 3rd floor",
+    "postalCode": "6827 AV",
+    "city": "Arnhem",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": null,
+    "website": "https://deftpower.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "deftpower",
+        "name": "Deftpower",
+        "company": null,
+        "website": "https://deftpower.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "DEF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/deftpower/logo_orig.svg"
+      },
+      {
+        "id": "allego",
+        "name": "Allego",
+        "company": {
+          "legalName": "Allego B.V.",
+          "street": "Westervoortsedijk 73",
+          "postalCode": "6827 AV",
+          "city": "Arnhem",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.allego.eu",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ALL",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/allego/logo_orig.svg"
+      },
+      {
+        "id": "anwb-energie",
+        "name": "ANWB Energie B.V.",
+        "company": {
+          "legalName": "ANWB Energie B.V.",
+          "street": "Wassenaarseweg 220",
+          "postalCode": "2596 EC",
+          "city": "Den Haag",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.anwb.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ANW",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/anwb-energie/logo_orig.svg"
+      },
+      {
+        "id": "athlon-car-lease-netherlands",
+        "name": "Athlon Car Lease Netherlands B.V.",
+        "company": {
+          "legalName": "Athlon Car Lease Nederland B.V.",
+          "street": "Veluwezoom 4",
+          "postalCode": "1327 AG",
+          "city": "Almere",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.athlon.com/nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ATH",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/athlon-car-lease-netherlands/logo_orig.svg"
+      },
+      {
+        "id": "avia-switzerland",
+        "name": "Avia Switzerland",
+        "company": {
+          "legalName": "AVIA Vereinigung",
+          "street": "Badenerstrasse 329",
+          "postalCode": "8040",
+          "city": "Zürich",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.avia.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "AVI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-switzerland/logo_orig.svg"
+      },
+      {
+        "id": "avia-nl",
+        "name": "AVIA NL",
+        "company": {
+          "legalName": "Coöperatie AVIA Nederland U.A.",
+          "street": "Birkstraat 108",
+          "postalCode": "3768 HL",
+          "city": "Soest",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.avia.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "AVI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-nl/logo_orig.svg"
+      },
+      {
+        "id": "berkman-mobility-card",
+        "name": "Berkman / Mobility Card",
+        "company": {
+          "legalName": "Berkman / Mobility Card",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "MBC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/berkman-mobility-card/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "blink-charging-europe",
+        "name": "Blink Charging Europe",
+        "company": {
+          "legalName": "Blink Charging Belgium N.V.",
+          "street": "Posthoflei 3 bus 4",
+          "postalCode": "2600",
+          "city": "Berchem",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://blinkcharging.com/en-be",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "BLK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/blink-charging-europe/logo_orig.svg"
+      },
+      {
+        "id": "connectned",
+        "name": "ConnectNed B.V.",
+        "company": {
+          "legalName": "ConnectNed B.V.",
+          "street": "De Smalle Zijde 15",
+          "postalCode": "3903 LM",
+          "city": "Veenendaal",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.connectned.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "CON",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/connectned/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "edenred-mobility-france",
+        "name": "Edenred Mobility France",
+        "company": {
+          "legalName": "Edenred France SAS",
+          "street": "16 Rue François Ory",
+          "postalCode": "92120",
+          "city": "Montrouge",
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": "https://www.edenred.fr",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "EMF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-mobility-france/logo_orig.svg"
+      },
+      {
+        "id": "edenred-uta-mobility",
+        "name": "Edenred UTA Mobility S.r.l.",
+        "company": {
+          "legalName": "Edenred UTA Mobility S.r.l.",
+          "street": "Via Giovanni Battista Pirelli 18",
+          "postalCode": "20124",
+          "city": "Milano",
+          "country": "IT",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg",
+          "vatId": null
+        },
+        "website": "https://www.edenreduta.it",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "IT",
+            "partyId": "EUM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/edenred-uta-mobility/logo_orig.svg"
+      },
+      {
+        "id": "enercity",
+        "name": "Enercity AG",
+        "company": {
+          "legalName": "enercity AG",
+          "street": "Glockseeplatz 1",
+          "postalCode": "30169",
+          "city": "Hannover",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://www.enercity.de",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "ENC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enercity/logo_orig.svg"
+      },
+      {
+        "id": "e-on-de",
+        "name": "E.ON DE",
+        "company": {
+          "legalName": "E.ON Energie Deutschland GmbH",
+          "street": "Arnulfstraße 203",
+          "postalCode": "80634",
+          "city": "München",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://www.eon.de",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "EED",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/e-on-de/logo_orig.svg"
+      },
+      {
+        "id": "enviem",
+        "name": "Enviem",
+        "company": {
+          "legalName": "Enviem",
+          "street": "Stephensonstraat 25-27",
+          "postalCode": "3846 AK",
+          "city": "Harderwijk",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.enviem.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ENV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "essent",
+        "name": "Essent",
+        "company": {
+          "legalName": "Essent Retail Energie B.V.",
+          "street": "Willemsplein 4",
+          "postalCode": "5211 AK",
+          "city": "'s-Hertogenbosch",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.essent.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ESE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/essent/logo_orig.svg"
+      },
+      {
+        "id": "fastned",
+        "name": "Fastned",
+        "company": {
+          "legalName": "Fastned B.V.",
+          "street": "Amstelplein 44",
+          "postalCode": "1096 BC",
+          "city": "Amsterdam",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.fastnedcharging.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "FAS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fastned/logo_orig.svg"
+      },
+      {
+        "id": "fraikin",
+        "name": "Fraikin",
+        "company": {
+          "legalName": "Fraikin France",
+          "street": "9-11 Rue du Débarcadère",
+          "postalCode": "92700",
+          "city": "Colombes",
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": "https://www.fraikin.fr",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "FRK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/fraikin/logo_orig.svg"
+      },
+      {
+        "id": "general-motors",
+        "name": "General Motors",
+        "company": {
+          "legalName": "General Motors",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "GMC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/general-motors/logo_orig.svg"
+      },
+      {
+        "id": "greenchoice",
+        "name": "Greenchoice",
+        "company": {
+          "legalName": "Greenchoice B.V.",
+          "street": "Kruisplein 15",
+          "postalCode": "3014 DB",
+          "city": "Rotterdam",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.greenchoice.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "GRE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/greenchoice/logo_orig.svg"
+      },
+      {
+        "id": "jolt-energy",
+        "name": "Jolt Energy",
+        "company": {
+          "legalName": "Jolt Energy GmbH",
+          "street": "Baierbrunner Straße 23",
+          "postalCode": "81379",
+          "city": "München",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://jolt.energy",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "JEG",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/jolt-energy/logo_orig.svg"
+      },
+      {
+        "id": "justplugin",
+        "name": "Justplugin",
+        "company": {
+          "legalName": "Justplugin",
+          "street": "De Corridor 7",
+          "postalCode": "3621 ZA",
+          "city": "Breukelen",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://justplugin.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "JST",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/justplugin/logo_orig.svg"
+      },
+      {
+        "id": "kia-connect",
+        "name": "Kia Connect GmbH",
+        "company": {
+          "legalName": "Kia Connect GmbH",
+          "street": "Theodor-Heuss-Allee 11",
+          "postalCode": "60486",
+          "city": "Frankfurt am Main",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://www.kia.com/de",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "KIA",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kia-connect/logo_orig.svg"
+      },
+      {
+        "id": "laadkompas",
+        "name": "Laadkompas B.V.",
+        "company": {
+          "legalName": "Laadkompas B.V.",
+          "street": "Koperstraat 1A",
+          "postalCode": "1362 JB",
+          "city": "Almere",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://laadkompas.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "LKS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/laadkompas/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "leap24",
+        "name": "Leap24",
+        "company": {
+          "legalName": "Leap 24 B.V.",
+          "street": "Spoetnik 60",
+          "postalCode": "3824 MG",
+          "city": "Amersfoort",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://leap24.eu",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "24L",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/leap24/logo_orig.svg"
+      },
+      {
+        "id": "dieteren-energy",
+        "name": "D’Ieteren Energy",
+        "company": {
+          "legalName": "D’Ieteren Energy",
+          "street": "Maliestraat 50",
+          "postalCode": "1050",
+          "city": "Elsene",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://www.dieterenenergy.be",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "MBR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/dieteren-energy/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "maingau-energie",
+        "name": "MAINGAU Energie GmbH",
+        "company": {
+          "legalName": "MAINGAU Energie GmbH",
+          "street": "Ringstraße 4-6",
+          "postalCode": "63179",
+          "city": "Obertshausen",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://www.maingau-energie.de",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "MEG",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/maingau-energie/logo_orig.svg"
+      },
+      {
+        "id": "mbrella",
+        "name": "Mbrella",
+        "company": {
+          "legalName": "Mbrella BV",
+          "street": "Kantersteen 12",
+          "postalCode": "1000",
+          "city": "Brussel",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://www.mbrella.eu",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "AMO",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/mbrella/logo_orig.svg"
+      },
+      {
+        "id": "michelin-connected-fleet",
+        "name": "Michelin Connected Fleet",
+        "company": {
+          "legalName": "Masternaut Limited (MICHELIN Connected Fleet)",
+          "street": "Priory Park, Great North Road, Aberford",
+          "postalCode": "LS25 3DF",
+          "city": "Leeds",
+          "country": "GB",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg",
+          "vatId": null
+        },
+        "website": "https://connectedfleet.michelin.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "GB",
+            "partyId": "MCF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/michelin-connected-fleet/logo_orig.svg"
+      },
+      {
+        "id": "norsk-elbilforening-ladeklubben",
+        "name": "Norsk elbilforening / Ladeklubben",
+        "company": {
+          "legalName": "Norsk elbilforening",
+          "street": "Møllergata 16",
+          "postalCode": "0179",
+          "city": "Oslo",
+          "country": "NO",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg",
+          "vatId": null
+        },
+        "website": "https://elbil.no",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NO",
+            "partyId": "NEF",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/no.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/norsk-elbilforening-ladeklubben/logo_orig.svg"
+      },
+      {
+        "id": "avia-france",
+        "name": "Avia France",
+        "company": {
+          "legalName": "Avia France",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "FR",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "FR",
+            "partyId": "PYE",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/fr.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/avia-france/logo_orig.svg"
+      },
+      {
+        "id": "sparki",
+        "name": "Sparki B.V.",
+        "company": {
+          "legalName": "Sparki",
+          "street": "Kortrijksesteenweg 387",
+          "postalCode": "8530",
+          "city": "Harelbeke",
+          "country": "BE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg",
+          "vatId": null
+        },
+        "website": "https://sparki.be",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "BE",
+            "partyId": "SPK",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/be.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/sparki/logo_orig.svg"
+      },
+      {
+        "id": "stromnow",
+        "name": "StromNow",
+        "company": {
+          "legalName": "StromNow UG",
+          "street": null,
+          "postalCode": null,
+          "city": "Schönefeld",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://stromnow.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "SNW",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/stromnow/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "tvm",
+        "name": "TVM",
+        "company": {
+          "legalName": "TVM-diensten B.V.",
+          "street": "Van Limburg Stirumstraat 250",
+          "postalCode": "7901 AW",
+          "city": "Hoogeveen",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.tvm.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "TVM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tvm/logo_orig.svg"
+      },
+      {
+        "id": "union-tank-eckstein",
+        "name": "UNION TANK Eckstein GmbH & Co. KG",
+        "company": {
+          "legalName": "UNION TANK Eckstein GmbH & Co. KG",
+          "street": "Heinrich-Eckstein-Straße 1",
+          "postalCode": "63801",
+          "city": "Kleinostheim",
+          "country": "DE",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+          "vatId": null
+        },
+        "website": "https://www.uta.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "UTA",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/union-tank-eckstein/logo_orig.svg"
+      },
+      {
+        "id": "van-mossel-energy-services",
+        "name": "Van Mossel Energy Services B.V.",
+        "company": {
+          "legalName": "Van Mossel Energy Services B.V.",
+          "street": "Jan Vestersstraat 1",
+          "postalCode": "5145 MA",
+          "city": "Waalwijk",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.vanmossel.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "VME",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/van-mossel-energy-services/logo_orig.svg"
+      },
+      {
+        "id": "wattiqo",
+        "name": "Wattiqo B.V.",
+        "company": {
+          "legalName": "Wattiqo B.V.",
+          "street": null,
+          "postalCode": null,
+          "city": null,
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "WTQ",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wattiqo/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      },
+      {
+        "id": "wex",
+        "name": "WEX",
+        "company": {
+          "legalName": "WEX Europe Services B.V.",
+          "street": "Spoorstraat 200",
+          "postalCode": "4811 BH",
+          "city": "Breda",
+          "country": "NL",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+          "vatId": null
+        },
+        "website": "https://www.wexinc.com/nl-nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "WEX",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/wex/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "digital-charging-solutions",
+    "name": "Digital Charging Solutions",
+    "legalName": "Digital Charging Solutions GmbH",
+    "street": "Rosenstraße 18-19",
+    "postalCode": "10178",
+    "city": "Berlin",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE312237805",
+    "website": "https://www.digitalchargingsolutions.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "digital-charging-solutions",
+        "name": "Digital Charging Solutions",
+        "company": null,
+        "website": "https://www.digitalchargingsolutions.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "DCS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/digital-charging-solutions/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "easypark",
+    "name": "EasyPark",
+    "legalName": "Easypark AB",
+    "street": "Birger Jarlsgatan 57B",
+    "postalCode": "113 56",
+    "city": "Stockholm",
+    "country": "SE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg",
+    "vatId": "SE556626789301",
+    "website": "https://www.easypark.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "easypark",
+        "name": "EasyPark",
+        "company": null,
+        "website": "https://www.easypark.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "GB",
+            "partyId": "PAR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg"
+          },
+          {
+            "countryCode": "SE",
+            "partyId": "ESP",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/easypark/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "eco-movement",
+    "name": "Eco-Movement",
+    "legalName": "Eco-Movement BV",
+    "street": "Daalseplein 101",
+    "postalCode": "3511 SX",
+    "city": "Utrecht",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": null,
+    "website": "https://www.eco-movement.com",
+    "roles": ["NSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "eco-movement",
+        "name": "Eco-Movement",
+        "company": null,
+        "website": "https://www.eco-movement.com",
+        "roles": ["NSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "ECO",
+            "role": "NSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eco-movement/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "ecurious",
+    "name": "Ecurious",
+    "legalName": "Curious Mobility GmbH",
+    "street": "Leonrodstraße 38",
+    "postalCode": "80636",
+    "city": "München",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE462491360",
+    "website": "https://www.ecurious.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "ecurious",
+        "name": "Ecurious",
+        "company": null,
+        "website": "https://www.ecurious.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "ECU",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ecurious/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "enbw",
+    "name": "EnBW mobility+",
+    "legalName": "EnBW mobility+ AG & Co. KG",
+    "street": "Durlacher Allee 93",
+    "postalCode": "76131",
+    "city": "Karlsruhe",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE334538933",
+    "website": "https://www.enbw.com",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "enbw",
+        "name": "EnBW mobility+",
+        "company": null,
+        "website": "https://www.enbw.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "NBW",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/enbw/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "ev-analytica",
+    "name": "EV.analytica",
+    "legalName": "EV.analytica Kft.",
+    "street": "Zólyomi út 7. 3. em. 1.",
+    "postalCode": "1118",
+    "city": "Budapest",
+    "country": "HU",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/hu.svg",
+    "vatId": "HU32593321",
+    "website": "https://www.evanalytica.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "ev-analytica",
+        "name": "EV.analytica",
+        "company": null,
+        "website": "https://www.evanalytica.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "HU",
+            "partyId": "EVA",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/hu.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ev-analytica/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "evdc-network",
+    "name": "EVDC NETWORK",
+    "legalName": "EVDC ENERGY LLC",
+    "street": "125 Hillvue Ln",
+    "postalCode": "15237",
+    "city": "Pittsburgh",
+    "country": "US",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/us.svg",
+    "vatId": "88-0958881",
+    "website": "https://evdc.network",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "evdc-network",
+        "name": "EVDC NETWORK",
+        "company": null,
+        "website": "https://evdc.network",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CA",
+            "partyId": "EVC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ca.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evdc-network/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "evorada",
+    "name": "EVorada",
+    "legalName": "Appsome OÜ",
+    "street": "Tornimäe tn 3 // 5 // 7",
+    "postalCode": "10145",
+    "city": "Tallinn",
+    "country": "EE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ee.svg",
+    "vatId": "EE102803529",
+    "website": "https://evorada.eu",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "evorada",
+        "name": "EVorada",
+        "company": null,
+        "website": "https://evorada.eu",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "ES",
+            "partyId": "GAI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/evorada/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "ionity",
+    "name": "IONITY",
+    "legalName": "IONITY GmbH",
+    "street": "Bahnbogen 21",
+    "postalCode": "81671",
+    "city": "München",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE314552038",
+    "website": "https://www.ionity.eu",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "ionity",
+        "name": "IONITY",
+        "company": null,
+        "website": "https://www.ionity.eu",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "IOY",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ionity/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "joya",
+    "name": "JOYA",
+    "legalName": "JOYA Mobility AG",
+    "street": "Aargauerstrasse 182",
+    "postalCode": "8048",
+    "city": "Zürich",
+    "country": "CH",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+    "vatId": "CHE-396.197.307",
+    "website": "https://www.joya.ch",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "joya",
+        "name": "JOYA",
+        "company": null,
+        "website": "https://www.joya.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "SUI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          },
+          {
+            "countryCode": "CH",
+            "partyId": "XAX",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/joya/logo_orig.svg"
+      },
+      {
+        "id": "tcs",
+        "name": "TCS",
+        "company": {
+          "legalName": "Touring Club Schweiz",
+          "street": "Chemin de Blandonnet 4",
+          "postalCode": "1214",
+          "city": "Vernier",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.tcs.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "TCS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/tcs/logo_orig.svg"
+      },
+      {
+        "id": "gofast",
+        "name": "GOFAST",
+        "company": null,
+        "website": "https://www.gofast.swiss",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "GFS",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/gofast/logo_orig.svg"
+      },
+      {
+        "id": "iwb",
+        "name": "IWB",
+        "company": {
+          "legalName": "IWB Industrielle Werke Basel",
+          "street": "Margarethenstrasse 40",
+          "postalCode": "4002",
+          "city": "Basel",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.iwb.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "IWB",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/iwb/logo_orig.svg"
+      },
+      {
+        "id": "ewz",
+        "name": "ewz",
+        "company": {
+          "legalName": "Elektrizitätswerk der Stadt Zürich",
+          "street": "Tramstrasse 35",
+          "postalCode": "8050",
+          "city": "Zürich",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.ewz.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "EWZ",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/ewz/logo_orig.svg"
+      },
+      {
+        "id": "energie-360",
+        "name": "Energie 360°",
+        "company": {
+          "legalName": "Energie 360° AG",
+          "street": "Aargauerstrasse 182",
+          "postalCode": "8048",
+          "city": "Zürich",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.energie360.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "360",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/energie-360/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "kilovolta",
+    "name": "Kilovolta",
+    "legalName": "KILOVOLTA EASY GO, S.L.",
+    "street": "C/ Mataró 4",
+    "postalCode": "08184",
+    "city": "Palau-solità i Plegamans",
+    "country": "ES",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg",
+    "vatId": "ESB05873674",
+    "website": "https://kilovolta.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "kilovolta",
+        "name": "Kilovolta",
+        "company": null,
+        "website": "https://kilovolta.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "ES",
+            "partyId": "KLV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/es.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_500.webp",
+            "size": "500"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_orig.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/kilovolta/logo_orig.webp",
+            "size": "orig"
+          }
+        ],
+        "logoUrlSvg": null
+      }
+    ]
+  },
+  {
+    "id": "miio",
+    "name": "miio",
+    "legalName": "Muvext, S.A",
+    "street": "PCI Creative Science Park Aveiro Region, Via do Conhecimento, Edifício Central, S/N",
+    "postalCode": "3830-352",
+    "city": "Ílhavo",
+    "country": "PT",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/pt.svg",
+    "vatId": "PT515419923",
+    "website": "https://www.miio.com/pt/",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "miio",
+        "name": "miio",
+        "company": null,
+        "website": "https://www.miio.com/pt/",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "PT",
+            "partyId": "MUV",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/pt.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/miio/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "monta",
+    "name": "Monta",
+    "legalName": "Monta ApS",
+    "street": "Strandboulevarden 122",
+    "postalCode": "2100",
+    "city": "Copenhagen",
+    "country": "DK",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/dk.svg",
+    "vatId": "DK41668385",
+    "website": "https://monta.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "monta",
+        "name": "Monta",
+        "company": null,
+        "website": "https://monta.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DK",
+            "partyId": "MON",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/dk.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/monta/logo_orig.svg"
+      },
+      {
+        "id": "agrola",
+        "name": "AGROLA",
+        "company": {
+          "legalName": "AGROLA AG",
+          "street": "Theaterstrasse 15a",
+          "postalCode": "8401",
+          "city": "Winterthur",
+          "country": "CH",
+          "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+          "vatId": null
+        },
+        "website": "https://www.agrola.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "AGR",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/agrola/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "moveyou",
+    "name": "MoveYou",
+    "legalName": "MoveYou B.V.",
+    "street": "Het Want 3",
+    "postalCode": "8802 PV",
+    "city": "Franeker",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": "NL858013563B01",
+    "website": "https://moveyou.com",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "moveyou",
+        "name": "MoveYou",
+        "company": null,
+        "website": "https://moveyou.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "TQY",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/moveyou/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "nrg",
+    "name": "NRG",
+    "legalName": "NRG Group",
+    "street": "Transformatorweg 104",
+    "postalCode": "1014 AK",
+    "city": "Amsterdam",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": "NL861150132B01",
+    "website": "https://nrggroup.nl",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "nrg",
+        "name": "NRG",
+        "company": null,
+        "website": "https://nrggroup.nl",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "SGM",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/nrg/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "octopus-electroverse",
+    "name": "Octopus Electroverse",
+    "legalName": "Octopus Electroverse Limited",
+    "street": "UK House, 5th Floor, 164-182 Oxford Street",
+    "postalCode": "W1D 1NN",
+    "city": "London",
+    "country": "GB",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg",
+    "vatId": null,
+    "website": "https://electroverse.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "octopus-electroverse",
+        "name": "Octopus Electroverse",
+        "company": null,
+        "website": "https://electroverse.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "GB",
+            "partyId": "OCT",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/gb.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/octopus-electroverse/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "plugchoice",
+    "name": "Plugchoice",
+    "legalName": "Volt Time B.V.",
+    "street": "De Entree 99",
+    "postalCode": "1101 HE",
+    "city": "Amsterdam",
+    "country": "NL",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg",
+    "vatId": "NL861023390B01",
+    "website": "https://plugchoice.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "plugchoice",
+        "name": "Plugchoice",
+        "company": null,
+        "website": "https://plugchoice.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "NL",
+            "partyId": "PLU",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/nl.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/plugchoice/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "spirii",
+    "name": "Spirii",
+    "legalName": "Spirii ApS",
+    "street": "Bragesgade 8B",
+    "postalCode": "2200",
+    "city": "Copenhagen",
+    "country": "DK",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/dk.svg",
+    "vatId": null,
+    "website": "https://spirii.com",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "spirii",
+        "name": "Spirii",
+        "company": null,
+        "website": "https://spirii.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DK",
+            "partyId": "SPI",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/dk.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/spirii/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "telepass",
+    "name": "Telepass",
+    "legalName": "Telepass S.p.A.",
+    "street": "Via Laurentina 449",
+    "postalCode": "00142",
+    "city": "Roma",
+    "country": "IT",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg",
+    "vatId": "IT09771701001",
+    "website": "https://www.telepass.com",
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "telepass",
+        "name": "Telepass",
+        "company": null,
+        "website": "https://www.telepass.com",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "IT",
+            "partyId": "URB",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/it.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/telepass/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "transparent-laden",
+    "name": "Transparent-laden.de",
+    "legalName": "Anesda Nord UG (haftungsbeschränkt)",
+    "street": "Parkstr. 5",
+    "postalCode": "19309",
+    "city": "Lanz",
+    "country": "DE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg",
+    "vatId": "DE465629153",
+    "website": "https://transparent-laden.de",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "transparent-laden",
+        "name": "Transparent-laden.de",
+        "company": null,
+        "website": "https://transparent-laden.de",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "DE",
+            "partyId": "TPL",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/de.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/transparent-laden/logo_orig.svg"
+      }
+    ]
+  },
+  {
+    "id": "volvo-open-charge",
+    "name": "Volvo Open Charge",
+    "legalName": "Volvo Lastvagnar Aktiebolag",
+    "street": "Gropegårdsgatan 10",
+    "postalCode": "417 15",
+    "city": "Gothenburg",
+    "country": "SE",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg",
+    "vatId": null,
+    "website": null,
+    "roles": ["EMSP"],
+    "status": "IN_PREPARATION",
+    "brands": [
+      {
+        "id": "volvo-open-charge",
+        "name": "Volvo Open Charge",
+        "company": null,
+        "website": null,
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "SE",
+            "partyId": "VGC",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/se.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/volvo-open-charge/logo_orig.svg"
+      }
+    ]
+  }
+]
