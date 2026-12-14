@@ -47,6 +47,29 @@ const RoamingPartners = () => {
     [brandEntries],
   );
 
+  // Partners (one contract each) plus the sub-eMSPs they connect
+  const countByStatus = (status: RoamingPartner["status"]) => {
+    const partners = (roamingPartners ?? []).filter(
+      (partner) => partner.status === status,
+    );
+    const subBrands = partners.reduce(
+      (sum, partner) =>
+        sum +
+        partner.brands.filter((brand) => isSubBrand(brand, partner)).length,
+      0,
+    );
+    return {
+      partners: partners.length,
+      subBrands,
+      total: partners.length + subBrands,
+    };
+  };
+  const activeCount = countByStatus("ACTIVE");
+  const inPreparationCount = countByStatus("IN_PREPARATION");
+
+  const countBreakdown = ({ partners, subBrands }: typeof activeCount) =>
+    `${partners} ${partners === 1 ? "partner" : "partners"} + ${subBrands} ${subBrands === 1 ? "sub-eMSP" : "sub-eMSPs"}`;
+
   const headers = ["Logo", "Name", "Parties", "Roles", "Address", "Website"];
 
   const getLogoForBrand = (brand: RoamingPartnerBrand) =>
@@ -193,9 +216,37 @@ const RoamingPartners = () => {
   return (
     <div className="max-w-screen-xxl prose mx-auto my-4 rounded-lg border bg-white p-6">
       <h1>Roaming Partners</h1>
+      {roamingPartners && (
+        <div className="not-prose my-4 flex flex-wrap gap-4">
+          <div className="min-w-48 rounded-lg border px-4 py-3">
+            <div className="text-3xl font-semibold text-sintio-dark-blue">
+              {activeCount.total}
+            </div>
+            <div className="text-sm text-gray-600">
+              Active roaming partners &amp; sub-eMSPs
+            </div>
+            <div className="mt-1 text-xs text-gray-500">
+              {countBreakdown(activeCount)}
+            </div>
+          </div>
+          <div className="min-w-48 max-w-md rounded-lg border px-4 py-3">
+            <div className="text-3xl font-semibold text-amber-700">
+              {inPreparationCount.total}
+            </div>
+            <div className="text-sm text-gray-600">In preparation</div>
+            <div className="mt-1 text-xs text-gray-500">
+              {countBreakdown(inPreparationCount)}
+            </div>
+            <div className="mt-1 text-xs text-gray-500">
+              Technically ready, only the contract signature is still pending.
+            </div>
+          </div>
+        </div>
+      )}
       <p>
         OCPI roaming partners of Sintio. Partners marked as in preparation are
-        not live yet. A partner can operate several OCPI parties, each
+        technically connected and ready, but not live yet because the contract
+        has not been signed. A partner can operate several OCPI parties, each
         identified by a country code and a party ID (e.g. <code>SE*ESP</code>).
         The role describes what a partner does with Sintio:
       </p>
