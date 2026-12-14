@@ -1,5 +1,58 @@
 [
   {
+    "version": "3.0.0",
+    "date": "2026-12-14",
+    "category": "mobile",
+    "sections": {
+      "en": {
+        "features": [
+          "New app design: redesigned home header with Favorite, All chargers and Dashboard tabs, favorite chargers as a vertical list, new charger cards with a live charging view, and redesigned charger details, History and public charger screens",
+          "Swipe to start and stop charging",
+          "Connector selector now shows the plug icon for each connector; chargers with 3 or more connectors show the selected one plus an \"n+\" chip that opens a picker with all connectors",
+          "Charger details, public charger details and the ongoing public session now show the max power of the selected connector",
+          "Push notifications: the app asks for notification permission after login, and tapping a notification opens the related screen, even when it launches the app",
+          "Invoice notifications scroll to and highlight the invoice",
+          "Notifications are now shown while the app is open",
+          "Supported chargers can start public charging before the cable is plugged in; the user is asked to connect the cable right after",
+          "Added new white label app KLA Charge"
+        ],
+        "bugfixes": [
+          "Fixed French session details showing the Italian start/stop labels under remote access, and corrected the \"Nom\" label",
+          "Fixed the \"Unpaid\" invoice status showing in German in the English app",
+          "Added missing translations for the new connector and connect cable labels"
+        ],
+        "enhancements": [
+          "SuspendedEV and SuspendedEVSE states now show the live charging animation",
+          "Removed the extra gap in the home header"
+        ],
+        "chores": []
+      },
+      "de": {
+        "features": [
+          "Neues App-Design: überarbeiteter Startbildschirm-Header mit den Tabs Favoriten, Alle Ladestationen und Dashboard, Favoriten als vertikale Liste, neue Ladestationskarten mit Live-Ladeansicht sowie überarbeitete Ladestationsdetails, Verlauf und Bildschirme für öffentliche Ladestationen",
+          "Laden per Wischgeste starten und stoppen",
+          "Die Steckerauswahl zeigt jetzt das Steckersymbol für jeden Stecker; bei Ladestationen mit 3 oder mehr Steckern werden der ausgewählte Stecker und ein \"n+\"-Chip angezeigt, der eine Auswahl aller Stecker öffnet",
+          "Ladestationsdetails, öffentliche Ladestationsdetails und der laufende öffentliche Ladevorgang zeigen jetzt die maximale Leistung des ausgewählten Steckers",
+          "Push-Benachrichtigungen: Die App fragt nach der Anmeldung nach der Berechtigung für Benachrichtigungen, und ein Tippen auf eine Benachrichtigung öffnet den passenden Bildschirm, auch wenn dadurch die App gestartet wird",
+          "Rechnungsbenachrichtigungen scrollen zur Rechnung und heben sie hervor",
+          "Benachrichtigungen werden jetzt auch bei geöffneter App angezeigt",
+          "Unterstützte Ladestationen können öffentliches Laden starten, bevor das Kabel eingesteckt ist; der Nutzer wird direkt danach aufgefordert, das Kabel anzuschliessen",
+          "Neue White-Label-App KLA Charge hinzugefügt"
+        ],
+        "bugfixes": [
+          "Französische Ladevorgangsdetails zeigten unter Fernzugriff die italienischen Start-/Stopp-Bezeichnungen; zudem wurde die Bezeichnung \"Nom\" korrigiert",
+          "Der Rechnungsstatus \"Unpaid\" wurde in der englischen App auf Deutsch angezeigt",
+          "Fehlende Übersetzungen für die neuen Stecker- und Kabelanschluss-Bezeichnungen hinzugefügt"
+        ],
+        "enhancements": [
+          "Die Zustände SuspendedEV und SuspendedEVSE zeigen jetzt die Live-Ladeanimation",
+          "Zusätzlichen Abstand im Startbildschirm-Header entfernt"
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
     "version": "2.9.0",
     "date": "2026-10-19",
     "category": "mobile",
