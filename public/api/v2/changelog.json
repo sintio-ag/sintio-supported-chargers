@@ -53,6 +53,18 @@
     }
   },
   {
+    "version": "3.38.1",
+    "date": "2026-12-14",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **tariff-optimized charging** toggle to the Clemap pilot charger's page, with a badge showing whether the charger has applied the setting."
+        ]
+      }
+    }
+  },
+  {
     "version": "3.38",
     "date": "2026-12-01",
     "category": "portal",
