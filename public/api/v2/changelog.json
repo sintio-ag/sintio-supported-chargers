@@ -1,5 +1,51 @@
 [
   {
+    "version": "3.39",
+    "date": "2026-12-16",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **tariff price chart**: on charger details (personal and organization) it replaces the exceptions table, and on tariff details (organization and Sintio admin) it replaces the rate cards. The arrows move to the previous or next rate, or day by day for imported tariffs, which also have a date picker.",
+          "Added **All Day, Every 6 hours and All Week** ranges to the tariff price chart (All Week is hidden for imported tariffs), with a striped \"No rate\" zone for slots without a price.",
+          "Added a **Tariff name** card on personal charger details, and showed the price per kWh with 3 decimals on tariff details.",
+          "Added **charging blocked notification emails** per admin: a Notification switch for each admin in the Administrators tab, and a switch in the Add new administrator dialog (on by default).",
+          "Marked **imported tariffs** as read-only in the Sintio admin space: an Imported badge, no rate actions and no \"is roaming\" toggle; only the name and power utility can be edited.",
+          "Added a **Roaming chargers** column to the Sintio admin tariffs table."
+        ],
+        "enhancements": [
+          "Explained the **offline notification email**: an info icon in the technical contacts table, and new helper text in the technical contact form and the user profile.",
+          "Kept the **chargers and organizations tabs** visible, and the selected tab stays selected even when it has no results.",
+          "Treated a **phone number** with only the country code as empty."
+        ],
+        "bugfixes": [
+          "Fixed **installations at the same location** on the public map: one stacked pin with the count opens a list to choose from. The panel follows the Inoperative filter and stays the same when the user moves the map.",
+          "Fixed the **switch thumb** being off-centre in some dialogs (all switches in the portal)."
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
+    "version": "3.15",
+    "date": "2026-12-16",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **power utility card** on the charger page (name, identifier and logo) for paid global tariffs."
+        ],
+        "enhancements": [
+          "Treated a **phone number** with only the country code, or part of it, as empty."
+        ],
+        "bugfixes": [
+          "Fixed the **upcoming prices for the next 24h**: they continue into the next rate when the active rate ends, in Swiss time. Dynamic slots with the same price show as one entry, and \"best price\" no longer shows without an upcoming price."
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
     "version": "3.0.0",
     "date": "2026-12-14",
     "category": "mobile",
