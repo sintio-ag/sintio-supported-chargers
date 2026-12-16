@@ -1,5 +1,116 @@
 [
   {
+    "version": "3.39",
+    "date": "2026-12-16",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **tariff price chart**: on charger details (personal and organization) it replaces the exceptions table, and on tariff details (organization and Sintio admin) it replaces the rate cards. The arrows move to the previous or next rate, or day by day for imported tariffs, which also have a date picker.",
+          "Added **All Day, Every 6 hours and All Week** ranges to the tariff price chart (All Week is hidden for imported tariffs), with a striped \"No rate\" zone for slots without a price.",
+          "Added a **Tariff name** card on personal charger details, and showed the price per kWh with 3 decimals on tariff details.",
+          "Added **charging blocked notification emails** per admin: a Notification switch for each admin in the Administrators tab, and a switch in the Add new administrator dialog (on by default).",
+          "Marked **imported tariffs** as read-only in the Sintio admin space: an Imported badge, no rate actions and no \"is roaming\" toggle; only the name and power utility can be edited.",
+          "Added a **Roaming chargers** column to the Sintio admin tariffs table."
+        ],
+        "enhancements": [
+          "Explained the **offline notification email**: an info icon in the technical contacts table, and new helper text in the technical contact form and the user profile.",
+          "Kept the **chargers and organizations tabs** visible, and the selected tab stays selected even when it has no results.",
+          "Treated a **phone number** with only the country code as empty."
+        ],
+        "bugfixes": [
+          "Fixed **installations at the same location** on the public map: one stacked pin with the count opens a list to choose from. The panel follows the Inoperative filter and stays the same when the user moves the map.",
+          "Fixed the **switch thumb** being off-centre in some dialogs (all switches in the portal)."
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
+    "version": "3.15",
+    "date": "2026-12-16",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **power utility card** on the charger page (name, identifier and logo) for paid global tariffs."
+        ],
+        "enhancements": [
+          "Treated a **phone number** with only the country code, or part of it, as empty."
+        ],
+        "bugfixes": [
+          "Fixed the **upcoming prices for the next 24h**: they continue into the next rate when the active rate ends, in Swiss time. Dynamic slots with the same price show as one entry, and \"best price\" no longer shows without an upcoming price."
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
+    "version": "3.0.0",
+    "date": "2026-12-14",
+    "category": "mobile",
+    "sections": {
+      "en": {
+        "features": [
+          "New app design: redesigned home header with Favorite, All chargers and Dashboard tabs, favorite chargers as a vertical list, new charger cards with a live charging view, and redesigned charger details, History and public charger screens",
+          "Swipe to start and stop charging",
+          "Connector selector now shows the plug icon for each connector; chargers with 3 or more connectors show the selected one plus an \"n+\" chip that opens a picker with all connectors",
+          "Charger details, public charger details and the ongoing public session now show the max power of the selected connector",
+          "Push notifications: the app asks for notification permission after login, and tapping a notification opens the related screen, even when it launches the app",
+          "Invoice notifications scroll to and highlight the invoice",
+          "Notifications are now shown while the app is open",
+          "Supported chargers can start public charging before the cable is plugged in; the user is asked to connect the cable right after",
+          "Added new white label app KLA Charge"
+        ],
+        "bugfixes": [
+          "Fixed French session details showing the Italian start/stop labels under remote access, and corrected the \"Nom\" label",
+          "Fixed the \"Unpaid\" invoice status showing in German in the English app",
+          "Added missing translations for the new connector and connect cable labels"
+        ],
+        "enhancements": [
+          "SuspendedEV and SuspendedEVSE states now show the live charging animation",
+          "Removed the extra gap in the home header"
+        ],
+        "chores": []
+      },
+      "de": {
+        "features": [
+          "Neues App-Design: überarbeiteter Startbildschirm-Header mit den Tabs Favoriten, Alle Ladestationen und Dashboard, Favoriten als vertikale Liste, neue Ladestationskarten mit Live-Ladeansicht sowie überarbeitete Ladestationsdetails, Verlauf und Bildschirme für öffentliche Ladestationen",
+          "Laden per Wischgeste starten und stoppen",
+          "Die Steckerauswahl zeigt jetzt das Steckersymbol für jeden Stecker; bei Ladestationen mit 3 oder mehr Steckern werden der ausgewählte Stecker und ein \"n+\"-Chip angezeigt, der eine Auswahl aller Stecker öffnet",
+          "Ladestationsdetails, öffentliche Ladestationsdetails und der laufende öffentliche Ladevorgang zeigen jetzt die maximale Leistung des ausgewählten Steckers",
+          "Push-Benachrichtigungen: Die App fragt nach der Anmeldung nach der Berechtigung für Benachrichtigungen, und ein Tippen auf eine Benachrichtigung öffnet den passenden Bildschirm, auch wenn dadurch die App gestartet wird",
+          "Rechnungsbenachrichtigungen scrollen zur Rechnung und heben sie hervor",
+          "Benachrichtigungen werden jetzt auch bei geöffneter App angezeigt",
+          "Unterstützte Ladestationen können öffentliches Laden starten, bevor das Kabel eingesteckt ist; der Nutzer wird direkt danach aufgefordert, das Kabel anzuschliessen",
+          "Neue White-Label-App KLA Charge hinzugefügt"
+        ],
+        "bugfixes": [
+          "Französische Ladevorgangsdetails zeigten unter Fernzugriff die italienischen Start-/Stopp-Bezeichnungen; zudem wurde die Bezeichnung \"Nom\" korrigiert",
+          "Der Rechnungsstatus \"Unpaid\" wurde in der englischen App auf Deutsch angezeigt",
+          "Fehlende Übersetzungen für die neuen Stecker- und Kabelanschluss-Bezeichnungen hinzugefügt"
+        ],
+        "enhancements": [
+          "Die Zustände SuspendedEV und SuspendedEVSE zeigen jetzt die Live-Ladeanimation",
+          "Zusätzlichen Abstand im Startbildschirm-Header entfernt"
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
+    "version": "3.38.1",
+    "date": "2026-12-14",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added a **tariff-optimized charging** toggle to the Clemap pilot charger's page, with a badge showing whether the charger has applied the setting."
+        ]
+      }
+    }
+  },
+  {
     "version": "3.38",
     "date": "2026-12-01",
     "category": "portal",
@@ -26,7 +137,7 @@
           "Wrapped long **emails in the technical contacts tables** instead of cutting them off."
         ],
         "chores": [
-          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+          "Skipped the **customization call** on the main domain (www and next); white-label subdomains still load their branding."
         ]
       }
     }
@@ -47,7 +158,7 @@
           "Focused the **email field** on page load and after a tab change, including on PIN chargers, without showing a validation error."
         ],
         "chores": [
-          "Skipped the **customization call** on the main domain (`www` and `next`); white-label subdomains still load their branding."
+          "Skipped the **customization call** on the main domain (www and next); white-label subdomains still load their branding."
         ]
       }
     }
@@ -433,7 +544,7 @@
         ],
         "chores": [
           "Removed **portal-v2** from the monorepo, including the app, deployment pipelines, scripts and documentation.",
-          "Extracted the shared **`@sintio/logger`** package and moved the no-console rule into the shared ESLint preset.",
+          "Extracted the shared **@sintio/logger** package and moved the no-console rule into the shared ESLint preset.",
           "Updated the **setup documentation**, correcting the env example path and restoring the portal-v3 section."
         ]
       }
@@ -485,7 +596,7 @@
           "Enhanced the **user details section** UI in Sintio admin space.",
           "Improved **form validation feedback**, scrolling and focusing the first invalid Select or Phone input on client-side validation.",
           "Reduced unnecessary requests by fetching **RFID cards** only when the started-by label is shown.",
-          "Refactored tariff option handling into a single-pass **`partitionTariffOptions`** helper and colocated installation details form state."
+          "Refactored tariff option handling into a single-pass **partitionTariffOptions** helper and colocated installation details form state."
         ],
         "chores": []
       },
@@ -567,7 +678,7 @@
           "Fixed **scroll blocking** when the pointer is over a number input, keeping focus while scrolling.",
           "Fixed **subscription filter state** initializing from props to avoid an unnecessary \"no results\" flash.",
           "Greyed out **exception card edit/delete icons** when disabled.",
-          "Made **showPricesWithVAT** required in the user data schema and read **allowLocalAuthorization** safely from charger details.",
+          "Fixed **VAT price display** and **local authorization** reading on charger details.",
           "Improved **error message spacing** for the Type select input field."
         ],
         "enhancements": [],
@@ -679,7 +790,7 @@
           "Fixed **suspended state UI** in the desktop view.",
           "Made **admin charging sessions date inputs optional** with a max date of today.",
           "Removed the lingering **reset icon** on date inputs after reset.",
-          "Fixed **accessorKey and optional chaining** in admin chargers table columns.",
+          "Fixed missing values in the **admin chargers table** columns.",
           "Fixed **time locale consistency** in the long-term connectivity chart.",
           "Fixed **whitelabel color** being ignored in markup history and peaks charts."
         ],
@@ -1053,7 +1164,7 @@
           "Brought back **payment info column** in all charging sessions tables (organization charger history & detail, personal charger history & detail, single charger history, admin charging sessions & detail)."
         ],
         "bugfixes": [
-          "Fixed **unstable \"useMemo\" dependencies** in \"OcppLogsTable\" to prevent unnecessary re-renders.",
+          "Improved **OCPP logs table** performance by avoiding unnecessary re-renders.",
           "Fixed **notification button icon size** to use \"iconMd\"."
         ],
         "enhancements": [
@@ -1165,7 +1276,7 @@
           "Fixed **horizontal scroll** on page when interacting with the chart tooltip.",
           "Fixed **installation object handling** in charger detail page.",
           "Fixed **'Requires attention' card** to ignore chargers with inactive installations.",
-          "Fixed Sintio admin **user details page crash** when invoiceNumber is null."
+          "Fixed Sintio admin **user details page crash** for sessions without an invoice number."
         ],
         "enhancements": [
           "Improved **installation card in Google map** with legends and \"Inactive\" chargers count."
@@ -1636,7 +1747,7 @@
           "Fixed display and interaction errors on the **installation details page**.",
           "Fixed a visual bug where **table rows** would change color while clicking action buttons.",
           "Translated 'Start' and 'End' labels on charging session badges.",
-          "Restricted **organization cards** so only Sintio admins can click through them.",
+          "Organization cards now link through for **Sintio admins**.",
           "Fixed **QR codes** to automatically use the phone's language setting."
         ],
         "enhancements": [
