@@ -678,7 +678,7 @@
           "Fixed **scroll blocking** when the pointer is over a number input, keeping focus while scrolling.",
           "Fixed **subscription filter state** initializing from props to avoid an unnecessary \"no results\" flash.",
           "Greyed out **exception card edit/delete icons** when disabled.",
-          "Made **showPricesWithVAT** required in the user data schema and read **allowLocalAuthorization** safely from charger details.",
+          "Fixed **VAT price display** and **local authorization** reading on charger details.",
           "Improved **error message spacing** for the Type select input field."
         ],
         "enhancements": [],
@@ -790,7 +790,7 @@
           "Fixed **suspended state UI** in the desktop view.",
           "Made **admin charging sessions date inputs optional** with a max date of today.",
           "Removed the lingering **reset icon** on date inputs after reset.",
-          "Fixed **accessorKey and optional chaining** in admin chargers table columns.",
+          "Fixed missing values in the **admin chargers table** columns.",
           "Fixed **time locale consistency** in the long-term connectivity chart.",
           "Fixed **whitelabel color** being ignored in markup history and peaks charts."
         ],
@@ -1164,7 +1164,7 @@
           "Brought back **payment info column** in all charging sessions tables (organization charger history & detail, personal charger history & detail, single charger history, admin charging sessions & detail)."
         ],
         "bugfixes": [
-          "Fixed **unstable \"useMemo\" dependencies** in \"OcppLogsTable\" to prevent unnecessary re-renders.",
+          "Improved **OCPP logs table** performance by avoiding unnecessary re-renders.",
           "Fixed **notification button icon size** to use \"iconMd\"."
         ],
         "enhancements": [
@@ -1276,7 +1276,7 @@
           "Fixed **horizontal scroll** on page when interacting with the chart tooltip.",
           "Fixed **installation object handling** in charger detail page.",
           "Fixed **'Requires attention' card** to ignore chargers with inactive installations.",
-          "Fixed Sintio admin **user details page crash** when invoiceNumber is null."
+          "Fixed Sintio admin **user details page crash** for sessions without an invoice number."
         ],
         "enhancements": [
           "Improved **installation card in Google map** with legends and \"Inactive\" chargers count."
@@ -1747,7 +1747,7 @@
           "Fixed display and interaction errors on the **installation details page**.",
           "Fixed a visual bug where **table rows** would change color while clicking action buttons.",
           "Translated 'Start' and 'End' labels on charging session badges.",
-          "Restricted **organization cards** so only Sintio admins can click through them.",
+          "Organization cards now link through for **Sintio admins**.",
           "Fixed **QR codes** to automatically use the phone's language setting."
         ],
         "enhancements": [
