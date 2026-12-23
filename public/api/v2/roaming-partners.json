@@ -2418,6 +2418,55 @@
     ]
   },
   {
+    "id": "eponet",
+    "name": "Eponet",
+    "legalName": "Eponet AG",
+    "street": "Bahnhofstrasse 2",
+    "postalCode": "8590",
+    "city": "Romanshorn",
+    "country": "CH",
+    "countryFlagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg",
+    "vatId": "CHE-403.550.167",
+    "website": "https://eponet.ch",
+    "roles": ["EMSP"],
+    "status": "ACTIVE",
+    "brands": [
+      {
+        "id": "eponet",
+        "name": "Eponet",
+        "company": null,
+        "website": "https://eponet.ch",
+        "roles": ["EMSP"],
+        "parties": [
+          {
+            "countryCode": "CH",
+            "partyId": "EPO",
+            "role": "EMSP",
+            "flagUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/flags/ch.svg"
+          }
+        ],
+        "logos": [
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_50.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_50.webp",
+            "size": "50"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_100.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_100.webp",
+            "size": "100"
+          },
+          {
+            "urlPng": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_500.png",
+            "urlWebp": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_500.webp",
+            "size": "500"
+          }
+        ],
+        "logoUrlSvg": "https://sintio-ag.github.io/sintio-supported-chargers/img/roaming-partners/eponet/logo_orig.svg"
+      }
+    ]
+  },
+  {
     "id": "ev-analytica",
     "name": "EV.analytica",
     "legalName": "EV.analytica Kft.",
