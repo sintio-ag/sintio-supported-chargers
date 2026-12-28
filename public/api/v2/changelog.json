@@ -1,5 +1,50 @@
 [
   {
+    "version": "3.40",
+    "date": "2026-12-28",
+    "category": "portal",
+    "sections": {
+      "en": {
+        "features": [
+          "Added the **pricing step** to onboarding (step 3): the costs for the chosen charger as a bill, with VAT and a total per section. Sections billed by the organization show no amounts, and residents can continue without pricing when no prices are set yet.",
+          "Added the **account step** to onboarding (step 4): residents create an account and verify their email, or sign in, without leaving onboarding. Residents who are already signed in skip this step.",
+          "Added **grace period and maximum time fee** to the price per minute of public tariffs: two new fields in the rate form (organization and Sintio admin), enabled when the price per minute is above 0, and both values in the price per minute card on tariff details and charger details.",
+          "Added **power utility logos** to the tariffs lists (organization and Sintio admin) and to the global tariff details in the organization space. The lists show initials when there is no logo.",
+          "Split the organization tariffs list into **Organization and Global tabs**.",
+          "Linked each **charge point on the public map** to its public charging page.",
+          "Linked **global and roaming tariff names** on the organization tariff details to the same tariff in the Sintio admin space, for Sintio admins."
+        ],
+        "enhancements": [
+          "Preselected the **recommended charger** in onboarding, and kept the selected charger after a refresh, on Back and in shared links.",
+          "Loaded the **power utility dropdown** in the Sintio admin tariff form from Sintio's central list instead of a fixed list.",
+          "Sized the **charger details info row** to its content, so long names wrap between words.",
+          "Improved the **info cards under the tariff chart**: they always fill the full row.",
+          "Changed the **Roaming badge** colour from red to khaki."
+        ],
+        "bugfixes": [
+          "Fixed the **lost first click in pop-ups**: a field now gets the cursor on the first click, also after a dropdown or a helper text change. The vehicle make dropdown in the support ticket form keeps the focus after a selection.",
+          "Fixed sessions started or stopped with an **unnamed badge** showing \"Remote\": they now show \"RFID Badge\"."
+        ],
+        "chores": []
+      }
+    }
+  },
+  {
+    "version": "3.16",
+    "date": "2026-12-28",
+    "category": "public",
+    "sections": {
+      "en": {
+        "features": [
+          "Added **grace period and maximum time fee** to the price per minute card on the charger page, during a session and on the error page. The price per kWh and price per minute cards now use the full width."
+        ],
+        "enhancements": [],
+        "bugfixes": [],
+        "chores": []
+      }
+    }
+  },
+  {
     "version": "3.39",
     "date": "2026-12-16",
     "category": "portal",
